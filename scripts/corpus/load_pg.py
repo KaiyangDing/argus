@@ -19,10 +19,10 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+from argus.core.db import build_engine
 from sqlalchemy import text
 
 from argus.core.config import ArgusSettings
-from argus.core.db import build_engine
 
 _INSERT = text(
     """
