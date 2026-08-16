@@ -7,6 +7,7 @@ dependencies = [
     "httpx>=0.28.1",
     "langgraph>=1.2.11",
     "langgraph-checkpoint-sqlite>=3.1.1",
+    "mcp>=2.0.0",
     "pydantic>=2.13.4",
     "pydantic-settings>=2.15.0",
     "structlog>=26.1.0",
@@ -14,6 +15,7 @@ dependencies = [
 
 [project.scripts]
 argus = "argus.cli:main"
+argus-mcp = "argus.mcp_server:main"
 
 [build-system]
 requires = ["hatchling"]
