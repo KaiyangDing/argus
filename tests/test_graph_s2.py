@@ -224,3 +224,21 @@ async def test_s2_all_branches_empty_evidence_raises_without_summary_calls() -> 
         await graph.ainvoke({"company": "华致"}, {"configurable": {"thread_id": "t-empty"}})
     node_ids = [c[0] for c in stub.calls]
     assert not [n for n in node_ids if n.endswith("-summary")]  # 零证据不烧 LLM
+
+
+async def test_s2_resume_mid_subgraph_resumes_inside_failed_branch() -> None:
+    # 子图中段失败（summarize）：续跑既不动兄弟分支（pending writes），也不重跑
+    # 失败分支内已完成的节点（子图命名空间检查点）——两级续跑保护的可执行证明
+    stub = StubLLM(fail_once_node="r2-summary")
+    graph = _compile(stub)
+    cfg = {"configurable": {"thread_id": "t-resume-sub"}}
+    with pytest.raises(LLMCallError):
+        await graph.ainvoke({"company": "华致"}, cfg)
+
+    state = await graph.ainvoke(None, cfg)
+    assert state["report"] == "最终报告 [1][2]"
+    assert len(state["findings"]) == 4
+    node_ids = [c[0] for c in stub.calls]
+    assert node_ids.count("r2-summary") == 2  # 断点节点重跑一次
+    assert node_ids.count("r2-queries") == 1  # 同分支已完成节点不重跑（子图检查点）
+    assert node_ids.count("r1-summary") == 1  # 兄弟分支不重跑（pending writes）
