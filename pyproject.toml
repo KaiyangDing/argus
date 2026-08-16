@@ -15,6 +15,7 @@ dependencies = [
 
 [project.scripts]
 argus = "argus.cli:main"
+argus-eval = "argus.eval:main"
 argus-mcp = "argus.mcp_server:main"
 
 [build-system]
