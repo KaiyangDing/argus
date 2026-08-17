@@ -8,6 +8,7 @@ from scripts.corpus.build_chunks import (
     TABLE_MAX,
     TARGET_CHARS,
     _render_table,
+    _split_long_unit,
     build_doc_chunks,
 )
 
@@ -89,6 +90,28 @@ def test_text_aggregation_target_and_max() -> None:
     assert len(rows) == 2  # 700+600 超上限 1200，先冲洗再入
     assert rows[0]["seq"] == 0
     assert rows[1]["seq"] == 1
+
+
+def test_oversize_paragraph_split_at_sentence_boundary() -> None:
+    para = ("甲" * 500 + "。" + "乙" * 400 + "。" + "丙" * 600 + "。")  # 1503 字超长段
+    pieces = _split_long_unit(para)
+    assert "".join(pieces) == para  # 零字符损失
+    assert all(len(p) <= MAX_CHARS for p in pieces)
+    assert pieces[0].endswith("。")  # 切点落在句末标点之后
+
+    rows, report = build([_text(para)])
+    assert report["oversize_units"] == 1  # 哨兵入账
+    assert all(len(r["text"]) <= MAX_CHARS + 1 for r in rows)  # 块长受控（+1 为单元间换行）
+
+
+def test_oversize_paragraph_hard_cut_without_sentence_ends() -> None:
+    para = "长" * 2500  # 无任何句末标点
+    pieces = _split_long_unit(para)
+    assert [len(p) for p in pieces] == [MAX_CHARS, MAX_CHARS, 2500 - 2 * MAX_CHARS]
+    assert "".join(pieces) == para
+
+    _, report = build([_text("短段落不触发哨兵" * 10)])
+    assert report["oversize_units"] == 0
 
 
 def test_chunk_id_formula_and_schema_contract() -> None:

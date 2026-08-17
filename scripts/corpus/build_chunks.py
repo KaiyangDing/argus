@@ -43,6 +43,7 @@ FOLD_MAX = 200           # 表前缓冲 ≤ 此长折叠进表块（"单位：�
 DROP_TYPES = {"header", "footer", "page_number"}
 COMPANY_BY_SLUG = {"lpz": "良品铺子", "yh": "永辉超市", "szss": "三只松鼠"}
 
+_SENTENCE_ENDS = "。！？"
 _TR_RE = re.compile(r"<tr[^>]*>(.*?)</tr>", re.DOTALL)
 _TD_RE = re.compile(r"<t[dh][^>]*>(.*?)</t[dh]>", re.DOTALL)
 _TAG_RE = re.compile(r"<[^>]+>")
@@ -61,6 +62,26 @@ def _render_table(html: str) -> list[str]:
         stripped = _TAG_RE.sub(" ", html).strip()
         lines = [stripped] if stripped else []
     return [_COMMA_SPACE_RE.sub(",", unescape(line)) for line in lines]
+
+
+def _split_long_unit(text: str) -> list[str]:
+    """超长段兜底（v1 句切逻辑回迁）：按句末标点切进上限，窗口内无句界则硬切。
+
+    当前语料实测零触发（MinerU 版面段落受作者分段习惯约束，无一超 1200）；
+    本函数为未来语料（如产品阶段用户上传的密排长段文档）预置，触发即计入
+    report.oversize_units 哨兵。
+    """
+    pieces: list[str] = []
+    start = 0
+    n = len(text)
+    while n - start > MAX_CHARS:
+        window = text[start : start + MAX_CHARS]
+        cut_rel = max(window.rfind(ch) for ch in _SENTENCE_ENDS)
+        cut = start + (cut_rel + 1 if cut_rel >= 0 else MAX_CHARS)
+        pieces.append(text[start:cut])
+        start = cut
+    pieces.append(text[start:])
+    return pieces
 
 
 def _join_caption(value: object) -> str:
@@ -130,6 +151,7 @@ def build_doc_chunks(
     drops: dict[str, int] = {}
     counts = {"text": 0, "table": 0, "image": 0}
     titles = doclike_titles = tables_split = inline_tables = folded_contexts = 0
+    oversize_units = 0
 
     def emit(kind: str, text: str, page: int) -> None:
         section = " / ".join(levels[k] for k in sorted(levels))
@@ -204,10 +226,14 @@ def build_doc_chunks(
             stats.add(hit)
             addr_flags.extend(flag_address_lines(clean))
             clean = clean.strip()
-            if clean:
-                add_unit(clean, page)
-            else:
+            if not clean:
                 drops["empty_text"] = drops.get("empty_text", 0) + 1
+            elif len(clean) > MAX_CHARS:
+                oversize_units += 1  # 哨兵：超长段出现即入账，兜底行为可观测
+                for piece in _split_long_unit(clean):
+                    add_unit(piece, page)
+            else:
+                add_unit(clean, page)
         elif kind == "table":
             html, hit = sanitize_text(str(item.get("table_body") or ""))
             stats.add(hit)
@@ -254,6 +280,7 @@ def build_doc_chunks(
         "tables_split": tables_split,
         "inline_tables": inline_tables,
         "folded_contexts": folded_contexts,
+        "oversize_units": oversize_units,
         "sanitize_hits": {
             "id_number": stats.id_number, "mobile": stats.mobile,
             "landline": stats.landline, "email": stats.email,
