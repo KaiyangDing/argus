@@ -6,8 +6,8 @@
       "qwen-flash",
       "qwen-plus"
     ],
-    "recorded_at": "2026-08-16T19:32:51.723410+00:00",
-    "spent_yuan": "0.0535944"
+    "recorded_at": "2026-08-17T01:47:08.786017+00:00",
+    "spent_yuan": "0.0542760"
   },
   "entries": [
     {
@@ -21,7 +21,7 @@
       "response_text": "[\n  {\n    \"aspect\": \"经营业绩\",\n    \"focus\": \"营收、净利润与门店渠道变化\"\n  },\n  {\n    \"aspect\": \"供应链管理\",\n    \"focus\": \"原材料采购成本与供应商集中度\"\n  },\n  {\n    \"aspect\": \"品牌与市场\",\n    \"focus\": \"品牌影响力与消费者复购率\"\n  },\n  {\n    \"aspect\": \"合规与风险\",\n    \"focus\": \"食品安全记录与行政处罚情况\"\n  }\n]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-968e5582-eb98-988c-9477-2495c4ef1de1",
+      "request_id": "chatcmpl-4069868e-cc5c-9a1a-8d49-1e144b41d6ef",
       "usage": {
         "input": 118,
         "output": 102,
@@ -37,10 +37,10 @@
       },
       "endpoint": "chat",
       "request_digest": "ac12b73a23648795f5376291adf6f36965222d440c279ea9667d7fc7472d7061",
-      "response_text": "[\"良品铺子 营收增长\", \"良品铺子 净利润变化\", \"良品铺子 门店数量调整\"]",
+      "response_text": "[\"良品铺子 营收增长\", \"良品铺子 净利润表现\", \"良品铺子 门店数量变化\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-50571d46-bb72-98df-ae19-8c15a08cb0b8",
+      "request_id": "chatcmpl-fc2fdffd-50c6-9c5d-95f6-a6b2411babc3",
       "usage": {
         "input": 117,
         "output": 31,
@@ -56,35 +56,16 @@
       },
       "endpoint": "chat",
       "request_digest": "44e59d9337af2bceb331afb68e1f342fc1f00f241996a049b1631484791d390d",
-      "response_text": "[\"良品铺子 食品安全记录\", \"良品铺子 行政处罚\", \"良品铺子 食品质量违规\"]",
+      "response_text": "[\"良品铺子 食品安全记录\", \"良品铺子 行政处罚\", \"良品铺子 产品召回\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-197bc805-98ed-9052-99c2-5f01dd58f0bf",
+      "request_id": "chatcmpl-c38130fb-4bde-90ba-ad41-b6f91134d40a",
       "usage": {
         "input": 116,
-        "output": 34,
+        "output": 31,
         "cached": 0
       },
-      "cost_yuan": "0.000384"
-    },
-    {
-      "key": {
-        "node_id": "r2-queries",
-        "attempt": 1,
-        "call_index": 0
-      },
-      "endpoint": "chat",
-      "request_digest": "0be8f074abae838adf1cfa06338c6e06bf523d0ed1172ea8c1c9dfea45b8248a",
-      "response_text": "[\"良品铺子 原材料采购 成本分析\", \"良品铺子 供应商集中度 风险\", \"良品铺子 供应链管理 采购策略\"]",
-      "response_vectors": null,
-      "model": "qwen-flash",
-      "request_id": "chatcmpl-366ace14-db49-9f9b-802b-4e525cecdc9f",
-      "usage": {
-        "input": 117,
-        "output": 40,
-        "cached": 0
-      },
-      "cost_yuan": "0.0004284"
+      "cost_yuan": "0.0003624"
     },
     {
       "key": {
@@ -94,16 +75,35 @@
       },
       "endpoint": "chat",
       "request_digest": "443fa516ec5dc63d0ebc6d434d7a92e4bf8dacf1b04c29623e80460c29c411ee",
-      "response_text": "[\"良品铺子 品牌影响力\", \"良品铺子 消费者复购率\", \"良品铺子 市场口碑 顾客忠诚度\"]",
+      "response_text": "[\"良品铺子 品牌影响力\", \"良品铺子 消费者复购率\", \"良品铺子 用户忠诚度\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-08471c55-7b65-92af-9767-8bf56e4a49c8",
+      "request_id": "chatcmpl-9be43f23-e9d7-996d-884f-61e554804a75",
       "usage": {
         "input": 118,
-        "output": 39,
+        "output": 33,
         "cached": 0
       },
-      "cost_yuan": "0.0004224"
+      "cost_yuan": "0.0003792"
+    },
+    {
+      "key": {
+        "node_id": "r2-queries",
+        "attempt": 1,
+        "call_index": 0
+      },
+      "endpoint": "chat",
+      "request_digest": "0be8f074abae838adf1cfa06338c6e06bf523d0ed1172ea8c1c9dfea45b8248a",
+      "response_text": "[\"良品铺子 原材料采购成本\", \"良品铺子 供应商集中度\", \"良品铺子 供应链管理\"]",
+      "response_vectors": null,
+      "model": "qwen-flash",
+      "request_id": "chatcmpl-92fc10cf-7cb0-9fb1-a417-b33346ded1f7",
+      "usage": {
+        "input": 117,
+        "output": 31,
+        "cached": 0
+      },
+      "cost_yuan": "0.0003636"
     },
     {
       "key": {
@@ -112,36 +112,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "7dfbe346a300f460a32f9cd0ba56b01a9c9510cec3855fa0c4b8027fb6363a46",
-      "response_text": "良品铺子2023年经营业绩方面，营收与净利润数据未在证据中明确披露，证据不足。门店渠道方面，公司通过自建或租赁方式在湖北武汉、江苏南京、四川成都、广东东莞设立6个自运营区域中心仓，优化供应链布局；推进订单采配分离系统上线，提升到货准确率；持续缩短供应链路，提高供应商直送和工厂直发比例，库存周转较上年降低17.4%，商品满足率稳步提升。存货管理流程完善，涵盖采购、入库、仓储、盘点等环节，确保权责分离与数据规范。",
+      "request_digest": "98be4c2a797a3a79914ccb48067536adc8e4b7790f8219bed4f705fee60affc0",
+      "response_text": "良品铺子2023年经营业绩方面，营收与净利润数据未在证据中明确披露，证据不足。门店渠道方面，公司持续推进供应链优化，通过自建或租赁方式在武汉、南京、成都、东莞设立6个区域中心仓，实现订单采配分离系统上线，提升配送效率与到货准确率。同时，公司强化供应商直送和工厂直发比例，库存周转率较上年降低17.4%，满足率稳步提升。在采购模式上，推行“以销定采”及五级产销协同机制（年度规划至周度计划），并实现云南夏威夷果、新疆核桃等核心原料产地直采，有效控制货源风险。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-04315f20-e276-9aba-92d8-a6d98e2d1a66",
+      "request_id": "chatcmpl-05f7d1eb-e42b-980b-aeb5-dccf4d7f9775",
       "usage": {
-        "input": 2394,
-        "output": 132,
+        "input": 1901,
+        "output": 151,
         "cached": 0
       },
-      "cost_yuan": "0.0038232"
-    },
-    {
-      "key": {
-        "node_id": "r3-summary",
-        "attempt": 1,
-        "call_index": 0
-      },
-      "endpoint": "chat",
-      "request_digest": "a7ed545229a551141238ee25e5436a385573728727b98a5e248d7f2083ef4766",
-      "response_text": "良品铺子品牌影响力在2023年持续增强，通过自建及租赁区域中心仓、优化供应链管理及订单采配分离系统，显著提升商品供应稳定性与满足率，强化消费者信任。公司健全的存货管理制度与多维度风险防控机制保障了产品质量与库存周转效率。然而，报告未提供直接反映消费者复购率的数据或相关分析，该方面证据不足。",
-      "response_vectors": null,
-      "model": "qwen-flash",
-      "request_id": "chatcmpl-2577cddb-7676-9b11-9c72-7de46fcfe00a",
-      "usage": {
-        "input": 2395,
-        "output": 87,
-        "cached": 0
-      },
-      "cost_yuan": "0.0035004"
+      "cost_yuan": "0.0033684"
     },
     {
       "key": {
@@ -150,17 +131,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "4e28eecd47070dec854360ac409ead77d044baa3e4f676b8da2635b1f75886f7",
-      "response_text": "良品铺子2023年度未披露食品安全记录及行政处罚情况，相关信息披露不足。公司建立了较为完善的供应链管理与存货管理制度，涵盖采购、入库、仓储、盘点等环节，并通过系统化流程提升库存周转与到货准确率，强化了对产品质量与供应稳定性的控制。但报告中未提及食品安全事故、产品召回或监管部门处罚信息，无法评估其实际合规状况。整体来看，公司在内部风控机制方面有制度保障，但外部合规表现缺乏公开数据支撑。",
+      "request_digest": "7f62109d396c18733a7556b0223e97dd8bf4a2ca1e71bd3c30efa73a9bc4d4ee",
+      "response_text": "良品铺子在食品安全与合规方面建立了较为完善的内部控制体系，涵盖采购、仓储、保质期管理及物流报损等全流程管理制度。公司实行“以销定采”模式，通过五级产销协同机制优化供应链效率，并推进供应商直送和工厂直发以缩短链路。其自建或租赁的区域中心仓保障了快速响应能力，订单采配分离系统提升了到货准确率。公司制定了多项专项流程制度，对存货全生命周期进行规范管理，强化权责分离与风险防控。但公开报告中未披露任何关于食品安全事故、产品召回或行政处罚的具体记录，相关合规与风险信息证据不足。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-34e00c18-0e5c-9da9-a6e7-b3107c679709",
+      "request_id": "chatcmpl-66ce29b1-32a6-9945-a6a7-b56d082feb6f",
       "usage": {
-        "input": 2393,
-        "output": 108,
+        "input": 1900,
+        "output": 140,
         "cached": 0
       },
-      "cost_yuan": "0.0036492"
+      "cost_yuan": "0.003288"
     },
     {
       "key": {
@@ -169,17 +150,36 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "f39211f506bae8fd2772ca035ea9d5897e334df5a4e1fce67dedf91a2c2c4eac",
-      "response_text": "良品铺子通过自建或租赁方式在多地设立区域中心仓，优化供应链响应速度，并推进订单采配分离系统，提升供应商直送与工厂直发比例，有效降低库存周转天数，增强供应稳定性。公司建立覆盖采购、入库、仓储、盘点等环节的全流程存货管理制度，明确岗位职责与数据维护机制，保障存货管理规范。在供应商管理方面，实施第三方年度审核、分级与处罚机制，强化质量责任；同时完善全链路质量管控体系，包括标准升级、型式检验扩项及常态化监督，确保原料品质一致性。但报告未披露原材料采购成本具体构成及主要供应商集中度数据，相关指标证据不足。",
+      "request_digest": "953d67cd50d695c7cfb378e674b9751076ad05ab5dfec92867d366b6598e2fbb",
+      "response_text": "良品铺子供应链管理中，原材料采购成本与供应商集中度的相关信息在提供的证据中未明确披露。报告中未提及采购成本构成、价格波动情况或主要原材料的采购来源，亦无关于前五大供应商采购金额占比、集中度指标的数据。尽管公司存在多个子公司（如安徽良品、重庆良品等）及对外投资关联方，但其对供应链采购结构的影响未予说明。此外，高管团队背景多集中于零售、制造与商贸领域，未体现直接的供应链管理经验。综上，关于原材料采购成本与供应商集中度的核心数据证据不足，无法形成有效判断。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-3e08147d-1360-9c7f-9749-6c402b030529",
+      "request_id": "chatcmpl-9b5da443-5be8-9503-8046-181781920ea5",
       "usage": {
-        "input": 2128,
-        "output": 147,
+        "input": 2345,
+        "output": 135,
         "cached": 0
       },
-      "cost_yuan": "0.003612"
+      "cost_yuan": "0.003786"
+    },
+    {
+      "key": {
+        "node_id": "r3-summary",
+        "attempt": 1,
+        "call_index": 0
+      },
+      "endpoint": "chat",
+      "request_digest": "e5e363c4c9efdbaf3f0c99aa2e006b64425afebac2228e673763ae44ef5a3e9c",
+      "response_text": "良品铺子品牌影响力与消费者复购率方面，现有证据未直接披露相关数据或具体分析。报告中提及公司通过严格遴选供应商、推行五级产销协同机制及优化供应链管理，提升库存周转与产品满足率，间接反映其对产品质量与交付稳定性的重视，可能有助于增强消费者信任与复购意愿。此外，公司推进员工持股计划及多项管理制度修订，体现治理结构完善，或对品牌长期形象建设有积极影响。但关于品牌声量、市场认知度、用户忠诚度及复购率等核心指标，证据不足，无法形成有效结论。",
+      "response_vectors": null,
+      "model": "qwen-flash",
+      "request_id": "chatcmpl-7631461d-9b7f-9a5d-85a0-455c3375e91a",
+      "usage": {
+        "input": 1902,
+        "output": 129,
+        "cached": 0
+      },
+      "cost_yuan": "0.0032112"
     },
     {
       "key": {
@@ -188,17 +188,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "3cc249c22b17a228a6cee8903b4fbfb1567a3da450e51c14446ca1472ade0ae2",
-      "response_text": "**良品铺子尽调研究报告**\n\n**一、经营业绩**  \n良品铺子2023年营业收入与净利润具体数值未在可得证据中披露，财务表现核心指标缺乏直接支撑，证据不足。公司未通过所列证据（[1][2][3][4]）提供任何收入、利润、毛利率或同比变动数据。门店渠道运营方面，公司依托供应链优化提升终端响应能力：在湖北武汉、江苏南京、四川成都、广东东莞通过自建或租赁方式设立6个自运营区域中心仓，以缩短履约半径、强化区域协同 [3]；同步上线订单采配分离系统，实现以订单驱动生产与回货预约，显著提升到货准确率 [3]；持续压缩供应链层级，提高供应商直送与工厂直发比例，带动库存周转天数同比下降17.4%，商品满足率稳步提升 [3]。存货管理流程覆盖采购、入库、仓储、盘点等全环节，制度体系健全，包括《采购订单管理流程》《供应商回货管理流程》《门店商品盘点管理制度》等十余项专项制度，明确计划中心、商品质量中心、物流事业部及财务中心的权责分工，确保权责分离与数据规范 [3]。\n\n**二、供应链管理**  \n公司构建了多节点、区域化的仓配网络，在武汉、南京、成都、东莞布局6个自运营区域中心仓，增强供应链响应速度与弹性 [3]；订单采配分离系统上线后，实现采购计划与配送指令解耦，提升供需匹配精度 [3]；通过扩大直送直发比例，有效降低库存积压风险，库存周转效率改善有量化依据（-17.4%）[3]。存货管理制度完备，涵盖验收入库、储存保管、领用发出、盘点报损等全流程操作规范，并建立商品基本信息数据库，由采购中心统一维护编码、名称、规格等字段，变更需经审批 [3]。供应商质量管理方面，实施“自主审核+第三方年度审核”双轨机制，强化审核独立性与专业性；同步优化分级分类与处罚规则，对食品安全红线行为加大惩戒力度，压实供应商质量主体责任 [7]。全链路质量管控体系覆盖供应商准入、生产过程、入库检验及上市监控，依托CNAS认可实验室实现原料至终端闭环管理 [7]。但原材料采购成本构成、前五大供应商集中度、单一供应商依赖度等关键指标均无披露，相关证据不足。\n\n**三、品牌与市场**  \n品牌影响力提升体现为供应链韧性增强带来的供应稳定性改善：区域中心仓布局与订单采配分离系统落地，支撑商品满足率持续提升，间接强化消费者信任基础 [3]；健全的存货管理制度与多环节防损、保质期管理机制，保障了终端产品质量一致性与交付可靠性 [3]。然而，报告未提供复购率、NPS（净推荐值）、用户留存率、品牌搜索指数或市场份额变动等直接衡量品牌健康度与市场竞争力的量化指标，亦未披露营销费用投入、渠道结构变化或新品贡献率等关键市场表现数据，该方面证据不足。\n\n**四、合规与风险**  \n公司治理架构符合监管要求，监事会由3名监事组成，按《监事会议事规则》及《公司章程》规范运作，履行财务监督与高管履职监督职责 [4]；信息披露机制明确责任主体，承诺真实、准确、完整、及时披露信息 [4]。内部控制方面，存货管理、供应商审核、质量检测等环节均设有制度与执行留痕，如突击检查、视频检核、专项培训及“日常监督+专项检查+年度审核”三位一体模式 [7]。但所有证据均未载明2023年度食品安全事故、产品召回事件、市场监管部门行政处罚记录或消费者重大投诉处置情况；年报中亦未披露食安管理体系认证（如ISO 22000）运行状态或外部飞检结果，外部合规表现缺乏实证支撑，证据不足。\n\n**五、综合评估**  \n良品铺子在供应链组织能力与质量管控体系建设方面具备显著制度优势：区域中心仓网络、订单采配分离系统、全链条质量监督机制及CNAS实验室支撑形成较完整的风控闭环 [3][7]。存货管理制度覆盖全面、岗位权责清晰、信息系统嵌入核算逻辑，内控有效性具备操作基础 [3]。但核心经营数据（营收、利润）、上游议价能力表征（供应商集中度、成本结构）、终端用户行为数据（复购率、渠道转化效率）及外部合规实绩（食安处罚、召回记录）均无证据支持，关键维度存在系统性信息缺口。整体而言，公司展现出较强的运营管理规范性与体系化建设能力，但财务表现、市场动能与合规实绩等验证性指标缺失，制约对其可持续竞争力与风险敞口的实质性判断，尽调结论受限于当前证据完整性。",
+      "request_digest": "f08c9a04841aca80fbef4deaa36d388146f74f17b01bb25744759dadbf6257e2",
+      "response_text": "**良品铺子尽调研究报告**\n\n**一、经营业绩**  \n良品铺子2023年营业收入与净利润的具体数值在所提供的证据中未予披露，相关财务数据缺失，无法评估其盈利规模与增长态势 [1][2][3][4]。门店渠道方面，公司持续推进供应链基础设施建设，已在武汉、南京、成都、东莞通过自建或租赁方式设立6个区域中心仓，支撑多点辐射能力 [3]。2023年完成订单采配分离系统上线，实现以订单驱动供应商生产，并结合库存缺口发布回货计划，显著提升到货准确率 [3]。采购模式上，公司严格执行“以销定采”，并构建年度规划—半年度衔接—季度储备—月度预估—周度采购的五级S&OP产销协同机制 [3]。在原料端，已实现云南夏威夷果、新疆核桃、东北榛子、东北红松、越南腰果等核心品类全部或部分产地直采，强化对上游货源的可控性 [3]。库存管理成效方面，2023年库存周转率较上年下降17.4%，同时产品满足率稳步提升，反映供应链响应效率与履约能力增强 [3]。但该周转率下降是否源于销售承压或备货策略调整，证据未说明，原因不明 [3]。\n\n**二、供应链管理**  \n关于原材料采购成本构成、价格波动趋势、主要原料采购来源地及占比等关键成本信息，所有证据均未披露 [5][6][7][1]。前五大供应商名称、采购金额及其占总采购额比重等体现供应商集中度的核心指标，亦无任何数据支持 [5][6][7]。虽列示安徽良品、重庆良品、云南良品等多家子公司及杭州良品传媒、营养研究院等关联方，但证据未分析其在采购执行、集约化议价或风险分散中的实际作用 [1][2]。高管团队履历显示，现任及报告期内董事、高级管理人员主要来自家电零售（科龙电器）、商贸流通及设计类背景，无人具备食品行业供应链运营、大宗农产品采购或物流体系搭建的直接从业经历 [5][6][7]。因此，就采购成本控制能力、供应商结构稳健性及供应链专业治理水平，证据严重不足，无法形成有效判断 [5][6][7]。\n\n**三、品牌与市场**  \n品牌影响力、市场占有率、消费者复购率、用户忠诚度及第三方平台声量等核心市场指标，在全部证据中均未出现量化数据或定性分析 [1][2][3][4]。报告提及通过严格遴选供应商、推行五级产销协同及优化库存满足率，可间接支撑产品质量稳定性与交付可靠性，理论上有利于增强消费者信任 [3]；亦提及2023年实施员工持股计划及修订多项公司治理制度（含章程、董监事议事规则、关联交易制度等），体现治理结构持续完善，或对长期品牌信誉建设具有正向意义 [4]。但上述均为推导性描述，缺乏消费者调研、NPS（净推荐值）、重复购买率、社交媒体舆情等实证支撑 [1][2][3][4]。因此，关于品牌势能、用户粘性及市场竞争地位，证据不足，无法得出实质性结论。\n\n**四、合规与风险**  \n公司在食品安全与运营合规方面建立了覆盖采购、仓储、保质期管理、物流报损等环节的全流程内控制度体系，包括《采购订单管理流程》《供应商回货管理流程》《商品保质期管理制度》《物流报损管理制度》等十余项专项制度，强调权责分离与全生命周期规范 [3]。其“以销定采”模式与五级S&OP机制亦被明确列为风险防控手段 [3]。区域中心仓布局与供应商直送/工厂直发比例提升，进一步缩短链路、降低中间环节风险 [3]。然而，证据中未披露任何历史食品安全事故、产品召回事件、市场监管部门行政处罚记录或质量抽检不合格情况 [1][2][3][4]。合规表现虽有制度基础，但缺乏实际运行成效的验证数据，风险暴露底数不清，证据不足。\n\n**五、综合评估**  \n良品铺子在供应链基础设施投入、产销协同机制建设及存货全流程制度化管理方面展现出系统性规划能力，尤其在产地直采、中心仓网络与订单采配分离系统落地等方面具备实操进展 [3]。但核心经营结果（营收、利润）、关键供应链参数（采购成本、供应商集中度）、品牌市场表现（复购率、声量）及真实合规记录（处罚、召回）四大维度均存在显著数据空缺 [1][2][3][4][5][6][7]。高管团队缺乏食品供应链专业背景，亦构成潜在能力短板 [5][6][7]。综上，现有证据仅能确认其管理体系框架完整、部分执行动作落地，但无法支撑对其经营健康度、抗风险韧性及市场竞争力的有效评估。后续尽调须重点补充财务报表、供应商清单及采购明细、消费者行为数据及监管处罚档案等底层证据。",
       "response_vectors": null,
       "model": "qwen-plus",
-      "request_id": "chatcmpl-310a9244-0bb2-91be-a94d-ebd54f0ecb90",
+      "request_id": "chatcmpl-a41dfb4c-19a7-9249-b274-3849f4c91ad0",
       "usage": {
-        "input": 4489,
-        "output": 1055,
+        "input": 4353,
+        "output": 1119,
         "cached": 0
       },
-      "cost_yuan": "0.017418"
+      "cost_yuan": "0.017658"
     },
     {
       "key": {
@@ -207,17 +207,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "829899d7a2f1b68820d649f537216d7d57afea824bfe7a08ecde15779ebc031b",
+      "request_digest": "fed250a7d803fcb42f149ff8a83872f4df2ed49590fcf8e430e35962f9523740",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-c26fda98-7533-9f9d-b9a8-c42713ac80db",
+      "request_id": "chatcmpl-68973c24-56c9-902a-8a19-7c6e8933661b",
       "usage": {
-        "input": 1248,
+        "input": 1312,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.001548"
+      "cost_yuan": "0.0016248"
     },
     {
       "key": {
@@ -226,17 +226,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "1637d696b0d7411ded1b44054378005f3c031a54df325049025b95ec7fcb4918",
+      "request_digest": "a5c2d046570ec08174b7c0518817b14c06b38d5274a9ebfe18460acc21166919",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-4eec43d9-03b7-966c-bf8d-d2ad5886fc31",
+      "request_id": "chatcmpl-f20a8303-accd-9478-8676-1de9a7f0d059",
       "usage": {
-        "input": 1248,
+        "input": 1312,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.001548"
+      "cost_yuan": "0.0016248"
     },
     {
       "key": {
@@ -245,17 +245,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "b97287f24ad61a02c89a3eebbc71b56ee4b78dd17e90a946914fcc1acc2540ba",
+      "request_digest": "29086d65ff908131db884e149a646ee887d7467245f0a635c41e97fb520ef1c5",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-d03ccb82-0c34-9f6e-af0f-014a9aceee7c",
+      "request_id": "chatcmpl-31f5e617-4f69-9e5b-a985-827cfcc89af0",
       "usage": {
-        "input": 1238,
+        "input": 1302,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.001536"
+      "cost_yuan": "0.0016128"
     },
     {
       "key": {
@@ -264,17 +264,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "4f2d91940e613e819470c06d115bf8b728cd0ef5eaabaffd995b4ee281f05c15",
+      "request_digest": "1d47a55187fd2c37cc8266ae11d108a984120594cfd312d8472be1264de52be6",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-ef1e0eb4-e3a3-9a85-972c-63956ea27fb3",
+      "request_id": "chatcmpl-4e323362-4c69-9183-a0b8-ee2df8b7d90f",
       "usage": {
-        "input": 1251,
+        "input": 1315,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0015516"
+      "cost_yuan": "0.0016284"
     },
     {
       "key": {
@@ -283,17 +283,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "232914956efd41ff0b05437c1e402c8148a806b00cf9663bd28c82077c73d3d6",
+      "request_digest": "21a47b27fc6fb5982bc27947ac3ab808db3515f0cb8ed90b700a26d2f42049ad",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-6e663ef1-a340-96f9-9659-57a7fc721023",
+      "request_id": "chatcmpl-42a60a31-885d-97f6-878c-e10b3fe937a6",
       "usage": {
-        "input": 1237,
+        "input": 1301,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0015348"
+      "cost_yuan": "0.0016116"
     },
     {
       "key": {
@@ -302,17 +302,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "ab42a6ef6c2559e76cb224d2a92a4c74c8bb9f6de213aa7f994486678689c098",
+      "request_digest": "c9eadc65aabd8f2098ee29e954b93ee4e4b6a377d4b01823a80e478d5c0a5e50",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-f25ddb2a-bf9d-9edb-b0ce-aa2c711185ec",
+      "request_id": "chatcmpl-616df58f-7e8d-9a78-8a6a-42d0983bbb87",
       "usage": {
-        "input": 1261,
+        "input": 1325,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0015636"
+      "cost_yuan": "0.0016404"
     },
     {
       "key": {
@@ -321,17 +321,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "85893252c37f6b388340ebcc20efc2ae0cb89d22403a9b01b0044d1029d6005b",
+      "request_digest": "9aab1a48805345af80ac1c239d7e70ddf832596cb691c2c86cbbd9ae2b2497c6",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-1db2db71-7f1c-9daa-a477-f983c6337b07",
+      "request_id": "chatcmpl-cd702400-ecd2-9115-9af7-7f973a6f5a0d",
       "usage": {
-        "input": 1237,
+        "input": 1301,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0015348"
+      "cost_yuan": "0.0016116"
     },
     {
       "key": {
@@ -340,17 +340,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "81b43eeb50345a42a736d098e79e4d4a8b4e0a5c4522b40c7a8db4444e2afd97",
+      "request_digest": "05a0a67ff4546ad538e2c32450f3998f380dcc0b141e4523e19eb97db3a1f62e",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-e0dfec1f-222c-9738-b2a3-9298bb78d407",
+      "request_id": "chatcmpl-5bf179a8-6fb4-9bdc-b115-812fa475df79",
       "usage": {
-        "input": 1236,
+        "input": 1300,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0015336"
+      "cost_yuan": "0.0016104"
     },
     {
       "key": {
@@ -359,17 +359,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "53183cc21d6a98eb073b55e37193feb5103af0a9f2e5be23795f328f9bf345a0",
-      "response_text": "支持：是  \n理由：证据未提及收入、利润、毛利率及同比变动数据。",
+      "request_digest": "4d0a654506146d56dc3ade1190b86dc785c135acb121ae33f7842880cbf1e9ce",
+      "response_text": "支持：是  \n理由：证据未披露2023年营业收入与净利润具体数值。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-28a57865-ab5e-9743-aa77-376f3dd468d9",
+      "request_id": "chatcmpl-df864c2c-2dbc-98ba-8f50-9fa0ac10b867",
       "usage": {
-        "input": 1885,
-        "output": 19,
+        "input": 1545,
+        "output": 20,
         "cached": 0
       },
-      "cost_yuan": "0.0023988"
+      "cost_yuan": "0.001998"
     },
     {
       "key": {
@@ -378,17 +378,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "05c8dcd3f6da633278b6f0b17c145ea8aabc83a19f0b587159610b95fa2b53e6",
-      "response_text": "支持：是  \n理由：证据显示供应链缩短，直送与直发比例提升，库存周转下降17.4%，满足率提升。",
+      "request_digest": "613f98da39b9e8ecd203c301761b908da81976988a0e3f89e372e12b22ce8842",
+      "response_text": "支持：是  \n理由：证据明确提及多品类产地直采，与论断一致。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-ed6a690e-56fc-9fdf-a75e-5d02b33bb3aa",
+      "request_id": "chatcmpl-7c3b5505-36d5-9cf8-9b52-b16628be302e",
       "usage": {
-        "input": 613,
-        "output": 31,
+        "input": 622,
+        "output": 20,
         "cached": 0
       },
-      "cost_yuan": "0.0009588"
+      "cost_yuan": "0.0008904"
     },
     {
       "key": {
@@ -397,17 +397,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "e7297265073e2b42537488e39d71ed866a26acbca76492b4cf4c8c8a2b0bf751",
-      "response_text": "支持：是  \n理由：证据显示库存周转较上年降低17.4%，直接支持论断。",
+      "request_digest": "d47cbed19ae8279582c3e1b52a40ecff0f512de9ba80abd4fccddd527076eec6",
+      "response_text": "支持：是  \n理由：证据未提及子公司及关联方在采购执行等环节的实际作用。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-5c5fed4c-1a30-9ee5-8505-51fa45a1f768",
+      "request_id": "chatcmpl-2d0d4c63-ebd4-94bf-8097-fea9c0bc8cb1",
       "usage": {
-        "input": 612,
-        "output": 23,
+        "input": 772,
+        "output": 21,
         "cached": 0
       },
-      "cost_yuan": "0.0009"
+      "cost_yuan": "0.0010776"
     },
     {
       "key": {
@@ -416,17 +416,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "251d7f7b08fc8dc44edff343ba1117d7366dac68adf7bf08ffe77a103d5254e6",
-      "response_text": "支持：是  \n理由：证据明确提及全链路管控体系及CNAS实验室闭环管理",
+      "request_digest": "a2bc49127d0ce52eec7d6e874fc59226dca0df94c5242009467d4cc59a8ef7b3",
+      "response_text": "支持：是  \n理由：证据显示采购与库存管理优化，间接支撑质量与交付稳定性。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-a63be717-3b16-9c59-bc90-4aa1ae285fd9",
+      "request_id": "chatcmpl-9a6682cc-9bba-9140-a03c-5a5f58c8b835",
       "usage": {
-        "input": 565,
-        "output": 20,
+        "input": 612,
+        "output": 21,
         "cached": 0
       },
-      "cost_yuan": "0.000822"
+      "cost_yuan": "0.0008856"
     },
     {
       "key": {
@@ -435,17 +435,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "db8d162fe752f361fc3e2bde55d24e77c91685205baa201a727bccdbad922550",
-      "response_text": "支持：是  \n理由：证据明确提及真实、准确、完整、及时披露信息及责任人。",
+      "request_digest": "e22bc26d698b9910968f6a078239b4e612748a1b3720b74a761e6d94220d398b",
+      "response_text": "支持：是  \n理由：证据明确提及提升供应商直送和工厂直发比例，缩短供应链路。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-e59fc97e-8c3c-9ee7-97bb-34303be763fa",
+      "request_id": "chatcmpl-53c85ca5-919a-9f90-bc00-5e456eaf5026",
       "usage": {
-        "input": 544,
-        "output": 21,
+        "input": 603,
+        "output": 23,
         "cached": 0
       },
-      "cost_yuan": "0.000804"
+      "cost_yuan": "0.0008892"
     },
     {
       "key": {
@@ -454,17 +454,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "67bcbc3d30ade2b234b72065ba124888179f793b30919284bdb96293045d7845",
-      "response_text": "支持：是  \n理由：证据显示制度覆盖全面、权责清晰且系统嵌入核算逻辑。",
+      "request_digest": "0c2c2fbfc834bcddaafdfea0f303b372477bb2c310d61492ff98a01954f3d2e8",
+      "response_text": "支持：是  \n理由：高管曾任职食品企业，具备供应链相关背景。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-1baabf05-6f1a-9726-b6e0-12d6bec97b4a",
+      "request_id": "chatcmpl-0fc049b9-0178-9eff-992f-286f4082482a",
       "usage": {
-        "input": 604,
-        "output": 22,
+        "input": 1493,
+        "output": 17,
         "cached": 0
       },
-      "cost_yuan": "0.0008832"
+      "cost_yuan": "0.001914"
     }
   ]
 }

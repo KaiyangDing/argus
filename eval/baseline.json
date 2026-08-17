@@ -1,8 +1,8 @@
 {
   "meta": {
     "llm_mode": "replay",
-    "corpus_hash": "sha256:129d200e9a3592e74b6d4364c379d2cf59312b9313698a6e5369bd74d7e12150",
-    "date": "2026-08-16T19:39:35+00:00",
+    "corpus_hash": "sha256:89c5f1febb98b9b57c915c64041fb7e6a14ffdfb90a42dfcd777901aca361017",
+    "date": "2026-08-17T01:58:17+00:00",
     "k_per_aspect": 4
   },
   "cases": {
@@ -15,68 +15,65 @@
       "trap_total": 2,
       "trap_leaks": 0,
       "quote_errors": 0,
-      "factual_sentences": 26,
-      "cited_sentences": 18,
-      "citation_rate": 0.6923,
+      "factual_sentences": 27,
+      "cited_sentences": 23,
+      "citation_rate": 0.8519,
       "invalid_refs": [],
       "faith_sampled": 6,
       "faith_supported": 6,
       "faithfulness": 1.0,
       "evidence_count": 7,
-      "report_chars": 1753,
-      "cost_yuan": "0.0535944"
+      "report_chars": 1820,
+      "cost_yuan": "0.0542760"
     },
     "yh": {
       "case_id": "yh",
       "company": "永辉超市",
       "must_total": 6,
-      "must_covered": 0,
-      "keypoint_coverage": 0.0,
+      "must_covered": 4,
+      "keypoint_coverage": 0.6667,
       "trap_total": 2,
       "trap_leaks": 0,
-      "quote_errors": 0,
-      "factual_sentences": 24,
-      "cited_sentences": 18,
-      "citation_rate": 0.75,
+      "quote_errors": 1,
+      "factual_sentences": 35,
+      "cited_sentences": 21,
+      "citation_rate": 0.6,
       "invalid_refs": [],
       "faith_sampled": 6,
       "faith_supported": 6,
       "faithfulness": 1.0,
       "evidence_count": 8,
-      "report_chars": 1539,
-      "cost_yuan": "0.0532236"
+      "report_chars": 1833,
+      "cost_yuan": "0.0636104"
     },
     "szss": {
       "case_id": "szss",
       "company": "三只松鼠",
       "must_total": 6,
-      "must_covered": 0,
-      "keypoint_coverage": 0.0,
+      "must_covered": 3,
+      "keypoint_coverage": 0.5,
       "trap_total": 2,
       "trap_leaks": 0,
-      "quote_errors": 0,
-      "factual_sentences": 25,
-      "cited_sentences": 21,
-      "citation_rate": 0.84,
-      "invalid_refs": [
-        6,
-        7
-      ],
+      "quote_errors": 1,
+      "factual_sentences": 33,
+      "cited_sentences": 30,
+      "citation_rate": 0.9091,
+      "invalid_refs": [],
       "faith_sampled": 6,
-      "faith_supported": 4,
-      "faithfulness": 0.6667,
-      "evidence_count": 5,
-      "report_chars": 1870,
-      "cost_yuan": "0.0564808"
+      "faith_supported": 6,
+      "faithfulness": 1.0,
+      "evidence_count": 9,
+      "report_chars": 1855,
+      "cost_yuan": "0.0584096"
     }
   },
   "aggregate": {
-    "keypoint_coverage": 0.0,
-    "citation_rate": 0.7608,
-    "faithfulness": 0.8889,
+    "keypoint_coverage": 0.3889,
+    "citation_rate": 0.787,
+    "faithfulness": 1.0,
     "trap_leaks": 0,
-    "quote_errors": 0,
-    "invalid_ref_count": 2,
-    "cost_yuan": "0.1632988"
+    "quote_errors": 2,
+    "invalid_ref_count": 0,
+    "cost_yuan": "0.1762960"
   }
 }

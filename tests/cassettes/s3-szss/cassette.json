@@ -6,8 +6,8 @@
       "qwen-flash",
       "qwen-plus"
     ],
-    "recorded_at": "2026-08-16T19:34:05.550053+00:00",
-    "spent_yuan": "0.0564808"
+    "recorded_at": "2026-08-17T01:48:42.085680+00:00",
+    "spent_yuan": "0.0584096"
   },
   "entries": [
     {
@@ -18,16 +18,16 @@
       },
       "endpoint": "chat",
       "request_digest": "ad2458b66ee6c93d8a77a8ae6af0b69038a53f92bbad528a86950b76c4c8695d",
-      "response_text": "[\n  {\n    \"aspect\": \"经营业绩\",\n    \"focus\": \"营收、净利润与门店渠道变化\"\n  },\n  {\n    \"aspect\": \"品牌影响力\",\n    \"focus\": \"品牌知名度、用户口碑与市场份额\"\n  },\n  {\n    \"aspect\": \"供应链管理\",\n    \"focus\": \"原材料采购、物流效率与品控能力\"\n  },\n  {\n    \"aspect\": \"市场竞争格局\",\n    \"focus\": \"主要竞争对手及差异化优势\"\n  }\n]",
+      "response_text": "[\n  {\n    \"aspect\": \"经营业绩\",\n    \"focus\": \"营收、净利润与门店渠道变化\"\n  },\n  {\n    \"aspect\": \"品牌与市场\",\n    \"focus\": \"品牌影响力、市场份额与消费者偏好\"\n  },\n  {\n    \"aspect\": \"供应链管理\",\n    \"focus\": \"原材料采购、生产效率与物流成本\"\n  },\n  {\n    \"aspect\": \"合规与风险\",\n    \"focus\": \"食品安全记录与法律诉讼情况\"\n  }\n]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-1aceea5c-51dc-9023-ad02-be5d1f697e9c",
+      "request_id": "chatcmpl-16ebff72-cc2c-9faf-8183-c5984fe311e3",
       "usage": {
         "input": 118,
-        "output": 102,
+        "output": 104,
         "cached": 0
       },
-      "cost_yuan": "0.000876"
+      "cost_yuan": "0.0008904"
     },
     {
       "key": {
@@ -40,7 +40,7 @@
       "response_text": "[\"三只松鼠 营收增长\", \"三只松鼠 净利润变化\", \"三只松鼠 门店数量调整\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-f3d63340-cc08-9031-b049-a65143673771",
+      "request_id": "chatcmpl-d95f8e8c-78e4-922d-b38a-235b24f8c040",
       "usage": {
         "input": 117,
         "output": 31,
@@ -50,22 +50,22 @@
     },
     {
       "key": {
-        "node_id": "r4-queries",
+        "node_id": "r2-queries",
         "attempt": 1,
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "1d4965826d0e741ce63d3e84a8de7bc0fba3b4325abac1b0f047e86614a184ce",
-      "response_text": "[\"三只松鼠 竞争对手\", \"坚果零食 市场格局\", \"三只松鼠 差异化优势\"]",
+      "request_digest": "464aa8f7f7123b5276eb3b617b36dd4c09d556e3809bbab0d5f02cfeda508719",
+      "response_text": "[\"三只松鼠 品牌影响力\", \"三只松鼠 市场份额\", \"三只松鼠 消费者偏好\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-160be0ab-a64c-936f-9d2c-2ff3646ae3f2",
+      "request_id": "chatcmpl-79cf1c08-2651-954d-ba9b-9906d813788e",
       "usage": {
-        "input": 115,
-        "output": 31,
+        "input": 118,
+        "output": 33,
         "cached": 0
       },
-      "cost_yuan": "0.0003612"
+      "cost_yuan": "0.0003792"
     },
     {
       "key": {
@@ -74,36 +74,36 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "ba6d15498a42cf6186f1f8a2b51b11c583dd61027fc0b2d9ed802bc7ff68fb00",
-      "response_text": "[\"三只松鼠 原材料采购\", \"三只松鼠 物流效率\", \"三只松鼠 品控能力\"]",
+      "request_digest": "213d9d75c4286e2d3e348c7599647fea95baee03bf088a8577a9807dd5635ac4",
+      "response_text": "[\"三只松鼠 原材料采购\", \"三只松鼠 生产效率\", \"三只松鼠 物流成本\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-e5fa16c2-ca41-9811-b3a6-a180fbb25abd",
+      "request_id": "chatcmpl-90e72b1d-bd9f-9aa8-8954-b743b17b7d9f",
       "usage": {
-        "input": 119,
-        "output": 32,
+        "input": 118,
+        "output": 30,
         "cached": 0
       },
-      "cost_yuan": "0.0003732"
+      "cost_yuan": "0.0003576"
     },
     {
       "key": {
-        "node_id": "r2-queries",
+        "node_id": "r4-queries",
         "attempt": 1,
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "c1dcb02afb5f421a34dd7c3358d860e86f9e9982ab85bd8d8347350cfaaa68e5",
-      "response_text": "[\"三只松鼠 品牌知名度\", \"三只松鼠 用户口碑\", \"三只松鼠 市场份额\"]",
+      "request_digest": "e954cbb0b151b548553ca94e61c3f119aab867116db652e1527642d45966f39d",
+      "response_text": "[\"三只松鼠 食品安全记录\", \"三只松鼠 法律诉讼 案件\", \"三只松鼠 食品质量 投诉\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-032bf83a-0411-94fb-b31d-eda8ffdfc594",
+      "request_id": "chatcmpl-3e3f8f76-be8b-992e-b9b9-f4bd48bdf433",
       "usage": {
         "input": 117,
-        "output": 30,
+        "output": 40,
         "cached": 0
       },
-      "cost_yuan": "0.0003564"
+      "cost_yuan": "0.0004284"
     },
     {
       "key": {
@@ -112,17 +112,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "a0011778720a39cf2e4053d7d304ce6dd4a7bf127d254128f884e86e585f34c1",
-      "response_text": "2023年三只松鼠营收表现依赖少数大客户，前五名客户合计销售额占总额60.34%，集中度较高。主营业务成本中，坚果类占比最高，达53.77%，但同比下滑3.50%；肉制品成本下降9.44%，果干与综合品类成本分别增长6.67%和31.94%。公司线上渠道覆盖淘宝、京东、抖音等平台，线下拓展至商超、便利店等，构建全渠道体系，累计服务超1.7亿消费者。报告期内合并范围发生变动，新增多家子公司并注销两家营销公司，但未披露门店数量变化及具体渠道布局调整情况，门店渠道变化证据不足。",
+      "request_digest": "0cc12760c37196305993a4a9dbccd4872f7f4d52f796016064c908c89b16f384",
+      "response_text": "2023年，三只松鼠营业收入达55.78亿元，净利润未在证据中明确披露。公司持续强化电商渠道，品牌影响力全国化，通过动画、短视频等内容输出实现超150亿次播放，获多项荣誉。报告期内合并范围变动，注销两家市场营销公司，新增包括无为公司、小鹿蓝蓝电商在内的多家子公司，显示业务结构优化。门店渠道方面，证据未提及直营或加盟门店数量变化，渠道布局调整细节不足。整体经营聚焦品牌生态与供应链整合，但具体门店运营数据缺失。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-9e350838-e3b3-9b64-8273-bef39c4f7eed",
+      "request_id": "chatcmpl-7ae63d5a-e543-9d3c-bb05-6b4024b56d97",
       "usage": {
-        "input": 2464,
-        "output": 158,
+        "input": 1706,
+        "output": 123,
         "cached": 0
       },
-      "cost_yuan": "0.0040944"
+      "cost_yuan": "0.0029328"
     },
     {
       "key": {
@@ -131,36 +131,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "25c5baad589936bd46cfa44daa3561e998a914b6e66b4bd78f169786582683a1",
-      "response_text": "三只松鼠构建了覆盖原材料采购、仓储物流与品控的垂直化供应链体系，通过全资子公司松鼠供应链、仓鼠物流实现对采购与物流环节的自主管控。公司自建中创检测等子公司强化品控能力，确保产品质量。2023年主营业务成本中坚果类占比超五成，显示其核心产品结构稳定。报告期内新增芜湖三只松鼠坚果食品有限公司等多家子公司，反映产能布局持续扩张。但报告未披露具体采购策略、供应商集中度及物流效率量化指标，相关细节证据不足。",
+      "request_digest": "a32300ac3faf4fdac15dbf9dfb5ade4c843025509253f0181e61f3125229a891",
+      "response_text": "三只松鼠通过自建供应链体系强化原材料采购与生产协同，旗下多家全资子公司覆盖食品生产、分装及供应链管理，形成一体化布局。2023年新增芜湖三只松鼠坚果食品有限公司等多家子公司，体现对核心品类产能的持续投入。公司依托全资子公司仓鼠物流实现自有物流体系运营，降低对外依赖，提升配送效率。尽管报告未披露具体生产效率数据与物流成本明细，但其全国化品牌影响力与多层级子公司架构表明供应链整合能力较强。证据不足：原材料采购策略、具体生产效率指标、物流成本构成及变动趋势。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-fd228e84-3520-9df2-8492-52a18146803d",
+      "request_id": "chatcmpl-1674e9a2-e4e4-9ace-a4e3-80ab237fc056",
       "usage": {
-        "input": 2466,
-        "output": 121,
+        "input": 1707,
+        "output": 131,
         "cached": 0
       },
-      "cost_yuan": "0.0038304"
-    },
-    {
-      "key": {
-        "node_id": "r4-summary",
-        "attempt": 1,
-        "call_index": 0
-      },
-      "endpoint": "chat",
-      "request_digest": "7d99d67a3830d18b474dcac76295783717bcf9b289e4c719a9a50760d926a52b",
-      "response_text": "三只松鼠在市场竞争中主要面对良品铺子、百草味等品牌，其核心竞争力体现在全国化品牌影响力与全渠道触达能力。公司通过IP形象“松鼠小美”构建多元化内容生态，覆盖短视频、动画及线下体验，累计网络播放量超150亿次，增强用户黏性。2023年入选多项权威榜单，品牌认可度持续提升。线上布局淘宝、京东、抖音等主流平台，线下拓展商超、便利店及社区零食店，实现全场景覆盖，服务消费者超1.7亿人次。但报告未明确提及主要竞争对手的具体市场份额或差异化策略对比，相关数据证据不足。",
-      "response_vectors": null,
-      "model": "qwen-flash",
-      "request_id": "chatcmpl-597c612e-af2d-936b-8ec1-7f6239d3b455",
-      "usage": {
-        "input": 2462,
-        "output": 145,
-        "cached": 0
-      },
-      "cost_yuan": "0.0039984"
+      "cost_yuan": "0.0029916"
     },
     {
       "key": {
@@ -169,17 +150,36 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "ef225d14f28d06d52c84530530af1969ee75dac8ae456087458ca1ebd3523bc9",
-      "response_text": "三只松鼠品牌知名度较高，依托电商渠道与IP化运营构建全国化认知，通过动画、短视频等内容输出覆盖超6亿观众，累计播放量超150亿次，并获多项权威荣誉，如《中国品牌500强》及新春坚果礼盒榜首。用户口碑方面，其在2023年获评多项公益与品牌影响力奖项，具备较强公众认可度。但市场份额仅1.04%，远低于行业集中度，且面临下沉市场白牌竞争与品类增长瓶颈。尽管推出千款新品并布局多品牌矩阵，但协同效应不足，主品牌仍占营收主导，整体品牌影响力尚未转化为显著市场占有率优势。证据不足：具体用户口碑评价数据、消费者忠诚度或复购率分析。",
+      "request_digest": "5e2b7d4eb27bf78567a89b98069a01e6e44264e3a8b5ed019682c8e63711fcda",
+      "response_text": "三只松鼠具备全国化品牌影响力，依托电商渠道与IP化运营，构建涵盖动画、短视频、周边等在内的多元内容生态，累计播放量超150亿次，获多项国家级荣誉，2023年入选中国品牌500强及新春坚果礼盒榜首。其主品牌在休闲食品领域粉丝数领先，商标获驰名保护。然而，市场整体集中度低，三只松鼠市占率仅1.04%，增长依赖线上流量与供应链优化，面临“增收不增利”压力。坚果品类虽为营收支柱（占50.52%），但增速波动大，增长动能减弱，全品类转型中多品牌协同效应不足，新品类培育与品控挑战显著。消费者偏好方面，证据未提供具体数据支持。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-53cd0d57-854f-9154-9b8e-64691b8fd256",
+      "request_id": "chatcmpl-287b341f-d1c1-98c5-9651-833544b55210",
       "usage": {
-        "input": 2480,
-        "output": 165,
+        "input": 1823,
+        "output": 174,
         "cached": 0
       },
-      "cost_yuan": "0.004164"
+      "cost_yuan": "0.0034404"
+    },
+    {
+      "key": {
+        "node_id": "r4-summary",
+        "attempt": 1,
+        "call_index": 0
+      },
+      "endpoint": "chat",
+      "request_digest": "96c203127e99fdb810fd88d022b40457c763fe6518cdf674b260a6aebbc08d82",
+      "response_text": "三只松鼠存在显著的食品安全风险，其代工模式导致投诉频发，黑猫投诉平台累计超4400条相关投诉，涉及发霉、异物及添加剂超标等问题，且天眼查显示其食品安全问题达259项，多次陷入“食品致癌物超标”争议。公司虽在2024年实现营收106.22亿元、净利润同比增长85.51%，但分红力度较弱，每10股派现1.25元，引发投资者不满。此外，大股东持续减持加剧资本信任危机。尽管其子公司三只松鼠（无为）有限责任公司具备食品生产与分装等资质，但未见其直接承担主要食品安全责任的明确记录。证据不足：具体法律诉讼案件细节及处理结果。",
+      "response_vectors": null,
+      "model": "qwen-flash",
+      "request_id": "chatcmpl-fa3117c0-6b37-9f67-aa02-4cc9a2f48e6d",
+      "usage": {
+        "input": 2391,
+        "output": 173,
+        "cached": 0
+      },
+      "cost_yuan": "0.0041148"
     },
     {
       "key": {
@@ -188,17 +188,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "48e97027a9a38b1bf5283db28e1f5e8aaa76e9c71499a077f624ec4772c8f029",
-      "response_text": "**三只松鼠尽调研究报告**\n\n**一、经营业绩**  \n三只松鼠2023年营收高度依赖头部客户，前五名客户合计销售金额占年度销售总额达60.34%，客户集中度显著偏高，存在单一客户依赖风险 [7]。主营业务成本结构以坚果类为主，金额为29.33亿元，占主营业务成本比重53.77%，但较2022年下降3.50个百分点，反映其核心品类增长承压 [3]。肉制品成本同比下降9.44%，果干与综合品类成本则分别增长6.67%和31.94%，显示公司正加速向非坚果品类拓展，但结构性调整尚未扭转坚果主导格局 [3]。公司已构建覆盖淘宝、京东、抖音、拼多多、唯品会等线上平台，以及大型商超、便利店、社区零食店等线下渠道的全渠道体系，累计服务消费者超1.7亿人次，淘系与京东系店铺粉丝合计超1.25亿 [2]。报告期内合并范围发生变动，新增芜湖三只松鼠坚果食品有限公司等5家子公司，同时注销镜湖万达、仓山万象两家营销公司，但年报未披露门店数量、单店产出、渠道收入占比及线下网点分布等关键运营指标，门店渠道变化情况证据不足 [3][6]。\n\n**二、品牌影响力**  \n三只松鼠品牌具备较强全国化认知基础，依托IP形象“松鼠小美”及衍生内容生态（含动画片《三只松鼠》《中国行》、抖音短视频矩阵等），网络播放量累计超150亿次，覆盖观众超6亿人次，并获央视“匠心坚果领先品牌”、《TopBrand 2023中国品牌500强》及新春坚果礼盒榜首等多项权威认可 [2]。2023年亦获评多项公益与ESG相关奖项，体现公众认可度持续提升 [2]。然而，品牌势能尚未有效转化为市场份额优势：据灼识咨询数据，其在中国零食行业整体市占率仅为1.04%，远低于行业前五企业合计5.9%的集中度水平，且面临下沉市场白牌产品激烈竞争与品类增长瓶颈 [5]。尽管公司2024年推出超千款新品并布局“小鹿蓝蓝”等子品牌，但主品牌仍绝对主导营收（2024年占比98.25%），多品牌协同效应未见实证支撑 [5]。关于用户口碑的具体评价维度、消费者复购率、NPS或忠诚度量化数据，年报及公开材料均未披露，相关证据不足 [2][5]。\n\n**三、供应链管理**  \n公司已建成垂直化供应链体系，通过全资子公司松鼠供应链、仓鼠物流实现采购与物流环节自主管控，并设立中创检测等子公司强化质量控制能力 [1]。坚果类成本占比长期稳定在50%以上，印证其以坚果为核心的产品结构与供应链聚焦策略 [3]。2023年新设芜湖三只松鼠坚果食品有限公司等多家子公司，指向产能布局持续扩张 [3][6]。但年报未披露原材料采购模式（如自采/代工比例）、前五大供应商集中度、平均采购周期、库存周转天数、物流履约时效或冷链覆盖率等关键效率指标，供应商管理与物流效能缺乏量化佐证，相关细节证据不足 [1][3][6]。\n\n**四、市场竞争格局**  \n三只松鼠核心竞争力体现为全国化品牌影响力与全渠道终端触达能力，主要竞对包括良品铺子、百草味等，但年报未列示对手具体市场份额、价格带分布、渠道渗透率或差异化策略对比数据 [2][3]。其IP化运营（如“松鼠小美”内容矩阵）与多平台覆盖能力构成差异化壁垒，线上+线下全场景触达已服务超1.7亿消费者 [2]。然而，行业整体呈现“大行业、小企业”特征，2024年市场规模近1.4万亿元但前五企市占率仅5.9%，竞争高度分散；叠加下沉市场白牌泛滥、低价竞争加剧，公司“高端性价比”策略面临盈利与规模平衡挑战 [5]。关于主要竞争对手的财务表现、渠道策略或新品响应速度等对标分析，现有证据均未覆盖，相关数据证据不足 [1][2][3][4][5]。\n\n**五、综合评估**  \n三只松鼠在品牌内容建设、全渠道覆盖广度及供应链垂直整合方面具备一定先发优势，IP资产与用户触达能力构成护城河雏形 [2]；但客户集中度过高、坚果基本盘增长动能衰减、多品牌协同未显实效、线下渠道精细化运营数据缺失等问题突出 [3][5][7]。其1.04%的行业市占率与60.34%的前五客户依赖度形成鲜明反差，揭示“品牌强、份额弱、控制力有限”的结构性矛盾。当前战略转型（全品类+多品牌）方向明确，但缺乏供应链韧性、渠道深度与用户粘性等底层能力的实证支撑。综上，公司在品牌势能转化、渠道质量提升及供应链效能量化管理等方面存在明显短板，持续增长可持续性存疑。关键运营与竞争对标数据普遍缺失，尽调结论受限于证据完整性，部分维度无法形成实质性判断 [1][2][3][4][5][6][7]。",
+      "request_digest": "12d7549ab83d82efe8e53b277fc8f1c1911650380caa693b949a69b1bcf406b7",
+      "response_text": "**三只松鼠尽调研究报告**\n\n**一、经营业绩**  \n2023年，三只松鼠营业收入为55.78亿元[1]。2024年营收达106.22亿元，同比增长49.3%；归属上市公司股东的净利润为4.08亿元，同比增长85.51%[9]。但2023年净利润金额未在可得证据中披露[1]。公司持续推进组织架构优化：报告期内注销芜湖市镜湖区、福州市仓山区两家市场营销有限责任公司；新设芜湖三只松鼠坚果食品有限公司、安徽小鹿蓝蓝电子商务有限公司等多家子公司，反映其向核心品类产能与子品牌电商渠道延伸的战略意图[3]。合并范围变动显示业务结构持续调整，但证据未提供直营或加盟门店数量、单店营收、坪效等门店运营相关数据，亦未说明线下分销渠道的具体增长路径与占比变化[1][3]。整体经营聚焦品牌生态构建与供应链整合，但缺乏门店层面的量化运营支撑[1]。\n\n**二、品牌与市场**  \n三只松鼠已建立全国化品牌影响力，依托电商渠道与IP化运营形成多元内容生态，动画片及短视频累计播放量超150亿次，覆盖超6亿观众，获国家级版权示范单位等多项荣誉[2][5]。2023年入选《TopBrand 2023中国品牌500强》及新春坚果礼盒榜首[2]。“三只松鼠”商标获国家知识产权局驰名商标保护[5]。淘系与京东系店铺粉丝合计超1.2亿，位列零食类目第一[5]。然而，行业集中度极低，前五大企业市占率仅5.9%，三只松鼠自身市占率仅为1.04%[6]。坚果品类为营收支柱，2024年贡献53.66亿元，占总收入50.52%，但增速波动剧烈（2020–2024年分别为−10.93%、4.33%、−18.8%、−7.18%、40.76%），增长动能趋弱[6]。多品牌战略下，“小鹿蓝蓝”等子品牌已纳入合并范围[3]，但证据未显示其营收贡献或协同效应，且消费者调研指出子品牌认知度不足，主品牌仍高度绑定“坚果”联想[7]。消费者偏好、复购率、NPS等关键市场指标证据不足[6][7]。\n\n**三、供应链管理**  \n三只松鼠通过全资子公司体系实现供应链纵向整合：松鼠供应链、仓鼠物流、松鼠食品、松鼠坚果食品、松鼠无为等覆盖采购、生产、分装、仓储、配送全环节[1][4]。其中仓鼠物流为自有物流主体，旨在降低对外部第三方物流依赖[1]。2023年新设芜湖三只松鼠坚果食品有限公司，强化坚果品类产能布局[3]；三只松鼠（无为）有限责任公司注册资本1亿元，2024年营收83.45亿元，净利润7356.13万元，是核心利润与营收来源之一[8]。但证据未披露原材料采购策略（如直采比例、供应商集中度）、单位生产成本、物流单票成本、库存周转天数等关键效率指标，亦无近年变动趋势分析[1][4][8]。\n\n**四、合规与风险**  \n食品安全风险突出：黑猫投诉平台截至2025年4月28日累计投诉近4400条，问题集中于发霉、异物、添加剂超标[7]；天眼查显示其涉食品安全问题达259项，多次陷入“食品致癌物超标”争议[7]。代工模式被明确认定为投诉高发主因[7]。尽管三只松鼠（无为）有限责任公司具备食品生产与分装资质[4][8]，但证据未表明其实际承担主要生产职能或已替代代工厂成为主力供应方。资本层面，2024年度分红方案为每10股派现1.25元（含税），合计0.5亿元，被投资者质疑分红力度薄弱[7]；大股东持续减持行为加剧市场信任危机[7]。港股IPO申请已于2025年4月25日递交，拟实现“A+H”双上市[9]，但法律诉讼具体案由、判决结果、监管处罚记录等证据均未提供[7][9]。\n\n**五、综合评估**  \n三只松鼠具备显著的品牌势能与线上渠道掌控力，内容传播能力与IP衍生能力行业领先，2024年营收重回百亿并实现利润高增，验证其“全品类+全渠道”转型初见成效[9]。但增长质量存疑：“增收不增利”现象再现（2025年一季度净利润同比下降22.46%）[6]，销售费用率达17.6%（18.68亿元/106.22亿元），远高于研发费用（0.28亿元）[9][7]，反映盈利模式对流量采购高度依赖。供应链虽具架构完整性，但代工模式引发的品控系统性风险尚未根本化解，食品安全投诉量级与监管问题数量构成实质性合规隐患[7]。多品牌协同、线下渠道盈利模型、新品类转化效率等关键战略命题，均缺乏证据支持其有效性。综上，公司成长性有支撑，但可持续性与抗风险能力受制于品控短板与盈利结构失衡，证据覆盖范围内未见系统性改善佐证[6][7][9]。",
       "response_vectors": null,
       "model": "qwen-plus",
-      "request_id": "chatcmpl-2d0bf403-be38-961b-9b22-50af67af2b88",
+      "request_id": "chatcmpl-dc53c9cb-7334-9d5b-897f-d3ee8adc5b71",
       "usage": {
-        "input": 3768,
-        "output": 1211,
+        "input": 4995,
+        "output": 1273,
         "cached": 0
       },
-      "cost_yuan": "0.017224"
+      "cost_yuan": "0.020174"
     },
     {
       "key": {
@@ -207,17 +207,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "796c594329459bc280e12f5587ae64853fa19214421abbec52796ded14fd0746",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "5a0ee63beea4f3d4d4e5fbe1d65d7dd66c71015b3890379d944ef08b610fcbe4",
+      "response_text": "覆盖：是\n原句：2024年营收达106.22亿元，同比增长49.3%；归属上市公司股东的净利润为4.08亿元，同比增长85.51%[9]。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-e23f3789-9f0e-9950-a318-c9cd0a87aec7",
+      "request_id": "chatcmpl-2ad893aa-8fa1-903d-9532-d63856db32de",
       "usage": {
-        "input": 1410,
-        "output": 7,
+        "input": 1471,
+        "output": 52,
         "cached": 0
       },
-      "cost_yuan": "0.0017424"
+      "cost_yuan": "0.0021396"
     },
     {
       "key": {
@@ -226,17 +226,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "0d05eb4118776bbb4babb404f953bd31f1ef8b27133dead9a6d4a36296cbe2a3",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "c0e8b0d0994f0c607d3e0344979c127fdc7ceeabb82d0292ccbe3848cd03546e",
+      "response_text": "覆盖：是\n原句：2024年营收达106.22亿元，同比增长49.3%；归属上市公司股东的净利润为4.08亿元，同比增长85.51%[9]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-b964cd75-b7a7-94cb-8b87-de10297b1e45",
+      "request_id": "chatcmpl-6f673015-0b77-9f46-9abe-0ba0e0fa7b6e",
       "usage": {
-        "input": 1407,
-        "output": 7,
+        "input": 1468,
+        "output": 51,
         "cached": 0
       },
-      "cost_yuan": "0.0017388"
+      "cost_yuan": "0.0021288"
     },
     {
       "key": {
@@ -245,17 +245,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "3471c6744399b866b3320d4ada103ed8e4d49172477e1da44ed5e43fc1a5ef63",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "e049953cb7dc792d9139c47c3ef89892c450bdd726e7319f21145e4a93b369fc",
+      "response_text": "覆盖：是\n原句：港股IPO申请已于2025年4月25日递交，拟实现“A+H”双上市[9]。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-8ebf132d-88d8-9766-897a-2e40573fa543",
+      "request_id": "chatcmpl-1ca325a1-4446-930f-9cf4-34ad204bdc30",
       "usage": {
-        "input": 1406,
-        "output": 7,
+        "input": 1467,
+        "output": 36,
         "cached": 0
       },
-      "cost_yuan": "0.0017376"
+      "cost_yuan": "0.0020196"
     },
     {
       "key": {
@@ -264,17 +264,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "cd48676a61b3a54d88c672eaef14270be013885723c8168f894aba90516346d6",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "5d174e3e576c5c9c74bfe978f911b2b4aa32e6a4ac7a32a4b2f85d927cff8e62",
+      "response_text": "覆盖：是\n原句：港股IPO申请已于2025年4月25日递交，拟实现“A+H”双上市[9]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-13ab7715-618d-970c-b4b8-68699ba252c8",
+      "request_id": "chatcmpl-c16cb11a-8f2d-9a4f-b5f6-68f063de44c6",
       "usage": {
-        "input": 1397,
-        "output": 7,
+        "input": 1458,
+        "output": 35,
         "cached": 0
       },
-      "cost_yuan": "0.0017268"
+      "cost_yuan": "0.0020016"
     },
     {
       "key": {
@@ -283,17 +283,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "49789f8fc82e9e6c961b214a8fbcf3e97bbf17d9c42590d4445608faa72e571f",
+      "request_digest": "a7bd31c0b22359b560c2f117a9089fdcb32e879984e581c76ebae478fff4aada",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-bf1e4034-ff12-9441-9a84-3646a0883aa3",
+      "request_id": "chatcmpl-95abf0df-37cf-9c42-8e4c-19a42e2414ef",
       "usage": {
-        "input": 1403,
+        "input": 1464,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.001734"
+      "cost_yuan": "0.0018072"
     },
     {
       "key": {
@@ -302,17 +302,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "25b9d759c8dd4e00872b38c74a7c3b0376050e83c8782c3b25c1ae9529cf6ccd",
+      "request_digest": "3c0e0fa19a32789b9c58b81f87fdcf22e5f750ad8f4df57b6bbd2e12bfb504dd",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-55796b7c-4f5c-9d09-8a49-8675b26a2696",
+      "request_id": "chatcmpl-df55bd0e-b4b8-92d3-a654-907baf37fb0b",
       "usage": {
-        "input": 1411,
+        "input": 1472,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0017436"
+      "cost_yuan": "0.0018168"
     },
     {
       "key": {
@@ -321,17 +321,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "2f4adf32b0c78ab8a06a7cb053e44e63bd3e8b87ae5a08fb7167d14147e574f2",
+      "request_digest": "beaef0667af2094f3e624d3a608b51b991375eb9a2d1e3fddefe487a8361de35",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-073a0cd3-26bc-9206-a07d-77c705016999",
+      "request_id": "chatcmpl-371e21bb-b8e7-9614-a63c-dba1abf89e68",
       "usage": {
-        "input": 1397,
+        "input": 1458,
         "output": 7,
-        "cached": 0
+        "cached": 1280
       },
-      "cost_yuan": "0.0017268"
+      "cost_yuan": "0.0018"
     },
     {
       "key": {
@@ -340,17 +340,36 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "f750d946a0b7c04f58e917e256cf8df1da295ea53e4e5f789d191d15c35abc4d",
+      "request_digest": "9f9f48c75ea4d1f02a34b4fdd6d3f78e7a223e8754990fc6d4810d179a99a976",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-588795e6-0f91-9031-8c11-7426bfe5aefe",
+      "request_id": "chatcmpl-83f64cc7-dd9a-9f63-8550-9a8017b480c2",
       "usage": {
-        "input": 1396,
+        "input": 1457,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0017256"
+      "cost_yuan": "0.0017988"
+    },
+    {
+      "key": {
+        "node_id": "judge-cite-1",
+        "attempt": 1,
+        "call_index": 0
+      },
+      "endpoint": "chat",
+      "request_digest": "6afe443044df274efd593f547861d196a5c8aa40faed499d94f1f528ceb6c694",
+      "response_text": "支持：是  \n理由：证据显示《2023年年度报告》原件在备查文件中，可包含营业收入数据。",
+      "response_vectors": null,
+      "model": "qwen-flash",
+      "request_id": "chatcmpl-c314ce05-fa3d-98f4-97c6-d58e2bc5d5fa",
+      "usage": {
+        "input": 609,
+        "output": 29,
+        "cached": 0
+      },
+      "cost_yuan": "0.0009396"
     },
     {
       "key": {
@@ -359,17 +378,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "0b3086d85fd87cf6a6a5930f296bdd992128febdfc3075e06a90be0003b66f09",
-      "response_text": "支持：是  \n理由：年报未披露门店数量等关键运营指标",
+      "request_digest": "ed2d7df937a6087a020f2c63f63ec72e4353d3fd050e226333e7529a7dc45919",
+      "response_text": "支持：是  \n理由：证据显示播放量超150亿次，覆盖超6亿观众，获国家级版权示范单位等荣誉。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-992d9aa3-4ec0-9a45-a264-e0a289a6613f",
+      "request_id": "chatcmpl-d5e36199-461d-9b13-8c7c-e2b8353098c6",
       "usage": {
-        "input": 731,
-        "output": 15,
+        "input": 765,
+        "output": 31,
         "cached": 0
       },
-      "cost_yuan": "0.0009852"
+      "cost_yuan": "0.0011412"
     },
     {
       "key": {
@@ -378,17 +397,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "fbb3afe4fb86d9642451fdd60cf8200e579cf168050d41281ce4d95438b09ac5",
-      "response_text": "支持：否  \n理由：证据未提“小鹿蓝蓝”子品牌及主品牌营收占比98.25%",
+      "request_digest": "0b7ef0ab6fb853ebba0045811cdbbcb0cb2f14ea0de157f79f5ba1d1609096ab",
+      "response_text": "支持：是  \n理由：证据显示子品牌纳入合并范围且认知度不足，与论断一致。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-0ef8ac81-3df3-9980-b48b-1cce8861518e",
+      "request_id": "chatcmpl-2f106cd5-9def-987e-9550-c38bbc3c3d4a",
       "usage": {
-        "input": 655,
-        "output": 28,
+        "input": 773,
+        "output": 23,
         "cached": 0
       },
-      "cost_yuan": "0.0009876"
+      "cost_yuan": "0.0010932"
     },
     {
       "key": {
@@ -397,17 +416,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "faae99d3acee2b294f3827e0e171e1ad8282b8f2386b732a73ee03b904128e24",
-      "response_text": "支持：是  \n理由：证据显示2023年新设芜湖三只松鼠坚果食品有限公司等子公司，符合产能扩张表述。",
+      "request_digest": "086a0d9b442433f4507b6feb3374e369d1ad796fde4d1ab08b35848beaaf7678",
+      "response_text": "支持：是  \n理由：证据显示该公司营收与净利润数据符合论断内容。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-575c03d1-e320-9fd7-863e-749abcb73353",
+      "request_id": "chatcmpl-aeb9bf0c-b38d-9c7d-900a-60d30957ab19",
       "usage": {
-        "input": 693,
-        "output": 31,
+        "input": 624,
+        "output": 18,
         "cached": 0
       },
-      "cost_yuan": "0.0010548"
+      "cost_yuan": "0.0008784"
     },
     {
       "key": {
@@ -416,17 +435,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "a9fd3e9c37d47932b4b08f761c941d98606571ad9162997738daa770e67817c9",
-      "response_text": "支持：是  \n理由：证据显示下沉市场白牌泛滥与低价竞争加剧，影响公司盈利与规模平衡。",
+      "request_digest": "4fc5de13ba4f2dcf0d3ec207d19db2b40f027655008c85203e67973b692c2ab7",
+      "response_text": "支持：是  \n理由：证据提及分红吝啬，与论断句内容一致。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-b1c0174f-58f7-9ebe-8f21-7772b275e09c",
+      "request_id": "chatcmpl-1dbff7f1-e4c4-9457-b699-990213b2396d",
       "usage": {
-        "input": 625,
-        "output": 26,
+        "input": 630,
+        "output": 19,
         "cached": 0
       },
-      "cost_yuan": "0.0009372"
+      "cost_yuan": "0.0008928"
     },
     {
       "key": {
@@ -435,17 +454,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "331faeb157e98c2cc21a2fb1bb1c34038fc086cf59bd5b96cbf27df2e467a33c",
-      "response_text": "支持：是  \n理由：证据显示关键数据缺失，尽调受限于证据完整性。",
+      "request_digest": "67c65d3006ba5eeafcf042054d7efc8cc31c697777a05a7ab78351482888e8c9",
+      "response_text": "支持：是  \n理由：证据显示品控与盈利结构问题未系统改善。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-4fd3dbd5-9e85-9fa6-abde-1409d7bb01f1",
+      "request_id": "chatcmpl-4e575f41-79b1-9d75-b73b-5c6c75e466f5",
       "usage": {
-        "input": 2385,
-        "output": 19,
+        "input": 1458,
+        "output": 18,
         "cached": 0
       },
-      "cost_yuan": "0.0029988"
+      "cost_yuan": "0.0018792"
     }
   ]
 }

@@ -6,8 +6,8 @@
       "qwen-flash",
       "qwen-plus"
     ],
-    "recorded_at": "2026-08-16T19:33:24.876054+00:00",
-    "spent_yuan": "0.0532236"
+    "recorded_at": "2026-08-17T01:47:56.157924+00:00",
+    "spent_yuan": "0.0636104"
   },
   "entries": [
     {
@@ -18,16 +18,16 @@
       },
       "endpoint": "chat",
       "request_digest": "7321cf4c90c006a9136cd030d045134a1300d9f5d87d3cfb55f9c545bbf96a35",
-      "response_text": "[\n  {\n    \"aspect\": \"经营业绩\",\n    \"focus\": \"营收、净利润与门店渠道变化\"\n  },\n  {\n    \"aspect\": \"供应链能力\",\n    \"focus\": \"生鲜采购成本与物流效率\"\n  },\n  {\n    \"aspect\": \"市场竞争地位\",\n    \"focus\": \"主要竞争对手与市场份额\"\n  },\n  {\n    \"aspect\": \"战略与转型\",\n    \"focus\": \"数字化转型与新业态布局\"\n  }\n]",
+      "response_text": "[\n  {\n    \"aspect\": \"经营业绩\",\n    \"focus\": \"营收、净利润与门店渠道变化\"\n  },\n  {\n    \"aspect\": \"供应链能力\",\n    \"focus\": \"生鲜采购成本与物流效率\"\n  },\n  {\n    \"aspect\": \"市场竞争力\",\n    \"focus\": \"市场份额与主要对手对比\"\n  },\n  {\n    \"aspect\": \"财务状况\",\n    \"focus\": \"资产负债率与现金流健康度\"\n  }\n]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-c29dbd50-45d6-9acb-bacb-d59b68fe8a76",
+      "request_id": "chatcmpl-811b7f30-2881-92d4-ad45-927120cdff06",
       "usage": {
         "input": 117,
-        "output": 97,
+        "output": 98,
         "cached": 0
       },
-      "cost_yuan": "0.0008388"
+      "cost_yuan": "0.000846"
     },
     {
       "key": {
@@ -37,10 +37,10 @@
       },
       "endpoint": "chat",
       "request_digest": "8e9b6a2e43dc804a2cc55159f1bc8a08270d6fde3892c48403883bb7bfca3a56",
-      "response_text": "[\"永辉超市 营收分析\", \"永辉超市 净利润变化\", \"永辉超市 门店数量调整\"]",
+      "response_text": "[\"永辉超市 营收增长\", \"永辉超市 净利润变化\", \"永辉超市 门店数量调整\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-3abcea26-19fc-97d1-b6d3-0322d4694e39",
+      "request_id": "chatcmpl-c874e1e8-e3b0-9c1c-b157-29baf3afabe7",
       "usage": {
         "input": 116,
         "output": 28,
@@ -50,22 +50,41 @@
     },
     {
       "key": {
+        "node_id": "r2-queries",
+        "attempt": 1,
+        "call_index": 0
+      },
+      "endpoint": "chat",
+      "request_digest": "53d40e48a652e7eceebb367d0c001542bfb6e2c3912bf980b0a3fc97ac467218",
+      "response_text": "[\"永辉超市 生鲜采购成本\", \"永辉超市 物流效率分析\", \"永辉超市 供应链优化\"]",
+      "response_vectors": null,
+      "model": "qwen-flash",
+      "request_id": "chatcmpl-9c43b0af-f406-9e1f-81b0-f1d4d5c12007",
+      "usage": {
+        "input": 115,
+        "output": 27,
+        "cached": 0
+      },
+      "cost_yuan": "0.0003324"
+    },
+    {
+      "key": {
         "node_id": "r3-queries",
         "attempt": 1,
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "239c336779e8c64a5d92335a98500cfc7d4fd56d9e014e61b27c568d618a14ac",
-      "response_text": "[\"永辉超市 市场份额\", \"永辉超市 竞争对手\", \"永辉超市 行业地位\"]",
+      "request_digest": "c854a230b2d7523db09a9471ec2db6ca0ed5cdb2c62498214ed37ea9a556abf0",
+      "response_text": "[\"永辉超市 市场份额\", \"永辉超市 竞争对手 对比\", \"永辉超市 零售行业 份额\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-db9007a9-0e82-90cc-8aec-1dd396d7d356",
+      "request_id": "chatcmpl-b6047999-996e-9766-83c0-6d3676a2f741",
       "usage": {
-        "input": 113,
-        "output": 29,
+        "input": 114,
+        "output": 34,
         "cached": 0
       },
-      "cost_yuan": "0.0003444"
+      "cost_yuan": "0.0003816"
     },
     {
       "key": {
@@ -74,36 +93,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "91998e270004a35244ba28d64e0712bf984e2a9a80b4dfe75f18f57d29518eec",
-      "response_text": "[\"永辉超市 数字化转型\", \"永辉超市 新业态布局\", \"永辉超市 全渠道战略\"]",
+      "request_digest": "ff7cfb79f782a4bc0f6a8816b8057073b6340197b514bb5b70a8f64dbe1cc63c",
+      "response_text": "[\"永辉超市 资产负债率\", \"永辉超市 现金流状况\", \"永辉超市 财务健康度\"]",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-f980feba-6d76-94be-b251-17c5ff50082f",
+      "request_id": "chatcmpl-8d03620a-f26f-9687-9d2e-7bec252b30d9",
       "usage": {
         "input": 115,
-        "output": 26,
+        "output": 33,
         "cached": 0
       },
-      "cost_yuan": "0.0003252"
-    },
-    {
-      "key": {
-        "node_id": "r2-queries",
-        "attempt": 1,
-        "call_index": 0
-      },
-      "endpoint": "chat",
-      "request_digest": "53d40e48a652e7eceebb367d0c001542bfb6e2c3912bf980b0a3fc97ac467218",
-      "response_text": "[\"永辉超市 生鲜采购 成本控制\", \"永辉超市 物流配送 效率提升\", \"永辉超市 供应链 仓储管理\"]",
-      "response_vectors": null,
-      "model": "qwen-flash",
-      "request_id": "chatcmpl-a7349d66-f783-983c-9dcf-50914dbb808f",
-      "usage": {
-        "input": 115,
-        "output": 34,
-        "cached": 0
-      },
-      "cost_yuan": "0.0003828"
+      "cost_yuan": "0.0003756"
     },
     {
       "key": {
@@ -112,55 +112,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "83ad83256012abb2b44f4a0559de43619e1dab7666b1e233f01da3034bd27e16",
-      "response_text": "2023年，永辉超市营业收入与净利润数据未在提供的证据中明确披露，因此相关指标情况证据不足。关于门店渠道变化，报告提及公司持续推进业态创新与数字化转型，但未提供具体门店数量增减、新开或关闭门店数量等量化信息，渠道布局调整细节证据不足。整体经营业绩表现及渠道动态需结合完整财务报表与业务分析进一步确认。",
+      "request_digest": "222ab06cf3bf3838d1bd8e3ade8247e510da968a4bd1a9afad6f9cac8e4db86f",
+      "response_text": "永辉超市2023年年度报告未提供明确的营收与净利润数据，相关财务表现信息证据不足。关于门店渠道变化，报告中未提及门店数量、新开或关闭情况，亦无渠道结构优化的具体信息，因此门店渠道变化情况证据不足。公司管理层保持稳定，董事长张轩松在任，董事会成员包括具有丰富零售及跨国经验的高管，如原京东集团CEO徐雷、牛奶零售集团前首席执行官Scott Anthony Price等，显示出较强的行业背景支撑。监事及高级管理人员多来自内部晋升，具备丰富的运营与管理经验。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-f09f7583-2c68-9189-9921-6f87cac62ec5",
+      "request_id": "chatcmpl-05da7e54-2ad1-90b7-a05d-8f8055c69945",
       "usage": {
-        "input": 2138,
-        "output": 86,
+        "input": 2191,
+        "output": 125,
         "cached": 0
       },
-      "cost_yuan": "0.0031848"
-    },
-    {
-      "key": {
-        "node_id": "r3-summary",
-        "attempt": 1,
-        "call_index": 0
-      },
-      "endpoint": "chat",
-      "request_digest": "309555db576e8c1910ffaf5aecc0a64aed1083a3bbb4e6877ab7f5a4badb6063",
-      "response_text": "永辉超市在市场竞争地位方面，主要竞争对手包括中百集团、红旗连锁等区域性零售企业。根据现有证据，公司未披露其在整体零售市场或生鲜零售细分领域的具体市场份额数据，亦未提供与主要竞争对手的直接对比分析。因此，关于永辉超市的具体市场份额及与竞争对手的相对竞争地位，证据不足，无法形成有效结论。",
-      "response_vectors": null,
-      "model": "qwen-flash",
-      "request_id": "chatcmpl-43d4e6c1-f346-974e-96af-f03c57225218",
-      "usage": {
-        "input": 2135,
-        "output": 78,
-        "cached": 0
-      },
-      "cost_yuan": "0.0031236"
-    },
-    {
-      "key": {
-        "node_id": "r4-summary",
-        "attempt": 1,
-        "call_index": 0
-      },
-      "endpoint": "chat",
-      "request_digest": "daa1104a9344dcd1e2ad5b5f30ff563517d598f7263184b11e3eaeed65f7a763",
-      "response_text": "永辉超市2023年持续推进数字化转型与新业态布局，由创始人张轩宁主导的永辉云创科技有限公司持续推动新零售业态创新。公司高管团队具备丰富的零售与科技背景，如李松峰曾任京东集团高级总监并担任永辉CTO，强化了技术驱动战略。在组织架构上，设立线上运营部、培训中心及新业务投资服务集群，体现对数字化与新兴业务的重视。然而，年度报告中未披露具体数字化投入、新技术应用进展或新业态（如超级物种、永辉生活）的经营数据与扩张情况，相关核心信息证据不足。",
-      "response_vectors": null,
-      "model": "qwen-flash",
-      "request_id": "chatcmpl-034c3026-8ddb-99dd-9658-0da3a9c6caa9",
-      "usage": {
-        "input": 2137,
-        "output": 132,
-        "cached": 0
-      },
-      "cost_yuan": "0.0035148"
+      "cost_yuan": "0.0035292"
     },
     {
       "key": {
@@ -169,17 +131,55 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "e2a9ba16724521273258df530ec5df9236fe294c64b6b37af3a23041230df347",
-      "response_text": "永辉超市具备较强的生鲜供应链管理能力，核心团队拥有逾二十年的生鲜采购与物流经验，尤其在源头标品打造、商品力提升及供应链流程管控方面表现突出。公司通过自建物流平台（如云商物流）实现对生鲜配送的自主掌控，强化了物流效率。其子公司普遍享受西部大开发税收优惠，企业所得税率降至15%，部分农产品相关子公司免征企业所得税或增值税，有效降低生鲜流通环节成本。此外，数字化转型推动供应链资源整合与柔性管理体系建设。但关于具体生鲜采购成本控制细节及物流时效性数据，证据不足。",
+      "request_digest": "53647f46d59fad70377a5df92ee690edc5f65fc8879852bfb8a23ffbdf100792",
+      "response_text": "永辉超市在生鲜采购成本与物流效率方面的供应链能力，其核心优势体现在管理层的行业经验与战略协同。董事会及高管团队具备丰富的零售、物流与供应链管理背景，如董事Scott Anthony Price曾任职UPS国际部执行副总裁，主导全球物流网络运营；吴光旺曾任大供应链部负责人，直接分管物配与工程板块，具备供应链全流程管理经验。此外，徐雷作为前京东集团CEO，推动供应链对外开放，其加入可能带来数字化与供应链协同优化的潜在赋能。然而，报告中未提供生鲜采购成本具体数据、物流配送时效、仓储覆盖率或成本控制指标等量化信息，相关财务与运营细节证据不足，无法评估实际效率水平。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-aa8a6b4e-7583-9217-90d8-e273cb94abb2",
+      "request_id": "chatcmpl-22432665-d014-96ee-8090-6c21e4795d9d",
       "usage": {
-        "input": 2163,
-        "output": 129,
+        "input": 2190,
+        "output": 149,
         "cached": 0
       },
-      "cost_yuan": "0.0035244"
+      "cost_yuan": "0.0037008"
+    },
+    {
+      "key": {
+        "node_id": "r4-summary",
+        "attempt": 1,
+        "call_index": 0
+      },
+      "endpoint": "chat",
+      "request_digest": "2cb67411e9afcd790d85c947d45d09bcb24d89d00e9e47b3241c4ee562b95c74",
+      "response_text": "永辉超市财务状况显示资产负债率持续高位，2024年末达89.9%，较2023年88.6%进一步上升，反映偿债压力加剧。现金流健康度承压，2025年三季报流动比率仅0.63，远低于安全水平，且2025年预亏21.4亿元，连续五年亏损累计超百亿元，资金回笼依赖资产出售，2024年通过出售中百集团股权等资产回款18.15亿元，但定增预案尚未落地，长期资金支撑能力存疑。尽管推进“胖改”调改门店并取得部分成效，但整体盈利能力未见根本改善，现金流难以覆盖转型投入与经营亏损，财务可持续性面临严峻挑战。证据不足：具体经营性现金流数据、债务结构明细及未来融资计划细节。",
+      "response_vectors": null,
+      "model": "qwen-flash",
+      "request_id": "chatcmpl-07d99f15-7aba-98f4-981e-cf8905cdaf55",
+      "usage": {
+        "input": 2318,
+        "output": 190,
+        "cached": 0
+      },
+      "cost_yuan": "0.0041496"
+    },
+    {
+      "key": {
+        "node_id": "r3-summary",
+        "attempt": 1,
+        "call_index": 0
+      },
+      "endpoint": "chat",
+      "request_digest": "e08e12ad4ddbac0f9c70bb13db3a360d7c70090392a1ce5d5b5348aa4441fc78",
+      "response_text": "永辉超市2024年营收675.74亿元，同比下降14.07%，归母净利润亏损14.65亿元，连续四年亏损超百亿。2025年营收进一步下滑至535.08亿元，同比降20.82%，净亏损扩大至25.52亿元，第四季度亏损占全年七成以上。公司持续进行门店调整，2024年调改31家门店，关闭232家尾部门店；2025年闭店达381家，且2026年起不再推进大范围“胖东来模式”调改。尽管调改门店客流与销售额提升，但整体收入受行业竞争加剧、电商冲击及战略转型影响，未能扭转下滑趋势。市场份额方面，证据未提供与主要竞争对手的直接对比数据，无法评估其市场地位变化。",
+      "response_vectors": null,
+      "model": "qwen-flash",
+      "request_id": "chatcmpl-e9af33b0-2270-96d7-a6e8-46426e913bb7",
+      "usage": {
+        "input": 2298,
+        "output": 195,
+        "cached": 0
+      },
+      "cost_yuan": "0.0041616"
     },
     {
       "key": {
@@ -188,17 +188,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "112772079a4227664342bf55f721778122673401faef332696664b71e54b3717",
-      "response_text": "**永辉超市尽调研究报告**\n\n**一、经营业绩**  \n永辉超市2023年度营业收入与净利润等核心财务指标未在提供的《2023年年度报告》中披露，相关数据缺失 [1]。报告虽提及“持续推进业态创新与数字化转型”，但未载明报告期内门店总数、新开/关闭门店数量、区域分布变化或渠道结构（如大卖场、mini店、线上占比）等量化信息 [1][2][3][4]。财务报告章节仅列示备查文件目录，未附具体财务数据或经营分析摘要 [1]。因此，关于公司2023年实际营收规模、盈利水平、同店增长、渠道扩张节奏及运营效率等关键业绩表现，证据不足，无法评估其经营健康度与成长性。\n\n**二、供应链能力**  \n永辉超市具备显著的生鲜供应链专业能力，核心管理团队拥有逾二十年生鲜采购与物流经验，尤其在源头标品打造、商品力提升及流程管控方面形成体系化优势 [5]。公司通过自建云商物流平台实现对生鲜配送环节的自主掌控，强化物流响应能力 [5]。在税收政策层面，多家区域性子公司（如重庆永辉、贵州永辉、永辉物流等共14家）依据西部大开发政策享受15%企业所得税优惠 [6][7]；另有两家农业类子公司（富平永辉现代农业、甘肃岷县永辉农业）因从事初级农产品加工生产，依法免征企业所得税 [6][7]；同时，部分鲜活肉蛋及蔬菜流通业务适用增值税免征政策 [6][7]。上述税收优惠直接降低生鲜流通环节综合成本，构成供应链成本优势的重要支撑。但报告未提供生鲜采购成本变动率、冷链覆盖率、平均配送时效、损耗率等可验证的运营指标，相关成本控制成效与物流效能证据不足 [5][6][7]。\n\n**三、市场竞争地位**  \n永辉超市明确将中百集团、红旗连锁列为同业竞争主体 [1]，但《2023年年度报告》未披露其在全国零售市场或生鲜细分领域的市场份额、门店数量排名、单店坪效、区域市占率等衡量竞争地位的核心数据 [1][2][3][4]。亦无与主要竞争对手在业态布局、价格策略、会员规模、数字化渗透率等方面的对比分析 [1][2][3][4]。因此，关于永辉超市当前市场位势、相对竞争优势强度及行业影响力，证据不足，无法判断其是否具备持续领先的竞争壁垒。\n\n**四、战略与转型**  \n公司2023年持续推进数字化转型与新零售业态探索，由创始人张轩宁主导的永辉云创科技有限公司为新业态孵化主体 [3]。高管团队呈现“零售+科技”复合背景：CTO李松峰曾任京东高级总监，强化技术驱动基因 [3]；组织架构上已设立线上运营部、培训中心及新业务投资服务集群，体现对数字化与新兴业务的战略倾斜 [4]。然而，报告未披露2023年数字化投入金额、核心系统（如ERP、WMS、OMS）升级进展、自营APP用户数/活跃度、到家业务GMV占比，亦未说明超级物种、永辉生活等新业态的存续状态、单店模型、扩张计划或经营成效 [1][2][3][4]。相关战略落地效果与资源转化效率证据不足。\n\n**五、综合评估**  \n永辉超市在生鲜供应链专业能力构建与政策红利运用方面具有扎实基础，依托资深团队、自建物流及系统性税收优惠形成差异化成本管控优势 [5][6][7]。公司治理结构清晰，高管团队兼具零售实操经验与数字化视野，战略方向聚焦明确 [3][4]。但核心经营数据（营收、利润）、渠道动态、市场份额、数字化投入产出及新业态进展等关键信息全面缺失 [1][2][3][4]，导致无法对其2023年实际经营质量、战略执行有效性及中长期竞争力进行实质性验证。现有证据仅能确认其能力储备与战略意图，无法支撑对其业绩表现、市场地位及转型成效的定量或定性结论。后续尽调亟需获取完整财务报表、业务分部数据、门店台账及数字化运营指标等补充材料。",
+      "request_digest": "01ea8cc8d24516b28c2d2ebd34e9d2d154ffa36b1a40f56c4dbe0b8edf83e53d",
+      "response_text": "**永辉超市尽调研究报告**\n\n**一、经营业绩**  \n永辉超市2023年年度报告未披露当期营业收入与净利润具体数值，亦未提供门店数量变动、新开/关闭门店明细及渠道结构优化进展等运营数据，相关财务与渠道表现信息证据不足 [1][2][3][4]。公司管理层整体保持稳定，董事长张轩松持续在任；董事会成员具备显著行业背景：徐雷曾任京东集团CEO，主导供应链对外开放与数字化运营；Scott Anthony Price曾任UPS国际部执行副总裁，负责全球220个市场物流网络；孙燕军拥有TPG资本及高盛直接投资部履历，专注跨境并购与资本市场 [2][4]。监事及高级管理人员多具内部晋升路径，如张建珍自2002年入职，历任店长、区域人力总监、培训中心负责人；罗金燕现任线上运营部副总经理，曾主管数字化业务发展与采购支持；吴光旺曾任副总裁并分管大供应链部、物配部及工程部，具备供应链全流程管理经验 [3]。但报告未载明上述高管在2023年实际履职成效或战略执行结果，管理层效能量化评估证据不足 [1][2][3][4]。\n\n**二、供应链能力**  \n董事会及高管团队在零售与物流领域具备深厚资历：Scott Anthony Price主导过DHL亚太区、沃尔玛亚洲区及UPS国际部运营；吴光旺直接分管物配与工程板块；徐雷推动京东供应链对外赋能，其加入理论上可强化永辉数字化协同能力 [2][3][4]。然而，《2023年年度报告》未提供任何生鲜采购成本、冷链时效、仓储覆盖率、单仓吞吐量或物流费用率等可衡量指标；亦无供应商集中度、直采比例、损耗率等关键供应链绩效数据 [1][2][3][4]。因此，其供应链实际运行效率、成本控制水平及响应能力均无法验证，相关能力评估证据不足。\n\n**三、市场竞争力**  \n2024年永辉超市营收675.74亿元，同比下降14.07%；归母净利润亏损14.65亿元，系连续第四年亏损，四年累计亏损超百亿元 [5]。2025年营收进一步下滑至535.08亿元（同比降20.82%），净亏损扩大至25.52亿元，其中第四季度亏损18.43亿元，占全年亏损总额的70%以上 [6]。门店端持续收缩：2024年关闭232家尾部门店，完成31家“胖东来模式”调改；2025年闭店达381家，且明确2026年起不再推进大范围“胖改”，仅保留小范围二次调优 [5][6]。虽调改门店客流与销售额提升，但因调改集中于下半年且占比有限，未能对整体收入形成支撑 [5]。证据未提供与中百集团、步步高、利群股份等同业在市占率、单店坪效、会员复购率或区域渗透率等方面的直接对比数据，其相对市场地位变化无法判定 [5][6]。\n\n**四、财务状况**  \n资产负债率持续攀升，2024年末达89.9%，较2023年末88.6%进一步上升，偿债压力加剧 [5]；2025年三季报流动比率仅为0.63，显著低于1.0的安全阈值，短期偿债能力严重承压 [8]。2025年预亏21.4亿元，为连续第五年亏损，五年累计亏损超百亿元 [8]。资金回笼高度依赖资产处置：2024年通过减持中百集团股权等实现回款18.15亿元，其中出售中百集团6710.13万股获资约4.4亿元 [7]。定增预案金额超30亿元，但截至2026年初尚未落地，长期资金来源存在重大不确定性 [8]。报告未披露有息负债结构（如短债/长债比例、平均利率、主要债权人）、经营性现金流净额、现金短债比等核心流动性指标，债务风险细节证据不足 [7][8]。\n\n**五、综合评估**  \n永辉超市当前面临系统性经营与财务双重危机：收入连续两年大幅下滑，亏损规模持续扩大，门店网络加速收缩，且已主动终止核心转型路径（“胖改”）的大规模实施 [5][6]。管理层虽具备国际化零售与供应链背景，但未能转化为可持续盈利改善 [2][3][4]；财务杠杆逼近极限，流动性指标严重恶化，资产变现已成为维系运转的关键手段 [5][7][8]。所有关键经营与财务维度均呈现负向趋势，且缺乏逆转性证据支撑。鉴于现有证据未显示任何实质性扭亏机制、有效融资落地进展或竞争壁垒重建迹象，其经营可持续性与财务稳健性均处于高风险状态。未来能否存续，高度依赖尚未兑现的定增落地及非经常性资产处置进度，但该路径不可持续。综合判断：永辉超市当前不具备自我修复能力，基本面持续恶化的趋势未见拐点，风险等级为“极高” [5][6][7][8]。",
       "response_vectors": null,
       "model": "qwen-plus",
-      "request_id": "chatcmpl-8780093b-1472-917b-b17c-1bd9b2e99154",
+      "request_id": "chatcmpl-bb0f00ac-26a4-924c-a0fe-17aee1fc5ae9",
       "usage": {
-        "input": 4758,
-        "output": 936,
+        "input": 5277,
+        "output": 1180,
         "cached": 0
       },
-      "cost_yuan": "0.017004"
+      "cost_yuan": "0.019994"
     },
     {
       "key": {
@@ -207,17 +207,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "e20899d608acbc7c0285228be6bdb825879f4f060f598e872ae8a19fbaa989e1",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "5f2a3a1b9359c8d7e9c1fc46443029a8926ec88d9fa7ed26c64b6604f6809801",
+      "response_text": "覆盖：是\n原句：2024年永辉超市营收675.74亿元，同比下降14.07%；归母净利润亏损14.65亿元，系连续第四年亏损，四年累计亏损超百亿元 [5]。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-b06e1739-d9c7-9392-a011-3b55276b3476",
+      "request_id": "chatcmpl-c6894f4a-da39-9524-9a80-a2e1378af55f",
       "usage": {
-        "input": 1130,
-        "output": 7,
+        "input": 1375,
+        "output": 59,
         "cached": 0
       },
-      "cost_yuan": "0.0014064"
+      "cost_yuan": "0.0020748"
     },
     {
       "key": {
@@ -226,17 +226,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "21743bc8c8edbc285134aeee0d011b92a80bf8192bdaef38e52fe82746a0c93f",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "3f0766c69041749a6758bc89aae899ba3655350217f2d256c16c0e58b49028fc",
+      "response_text": "覆盖：是\n原句：2024年永辉超市营收675.74亿元，同比下降14.07%；归母净利润亏损14.65亿元，系连续第四年亏损，四年累计亏损超百亿元 [5]。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-8c35515d-dcf6-9749-bfe0-3903cf25d06d",
+      "request_id": "chatcmpl-8b13dd69-f79c-91c6-8450-92bca2a6dce4",
       "usage": {
-        "input": 1127,
-        "output": 7,
+        "input": 1372,
+        "output": 59,
         "cached": 0
       },
-      "cost_yuan": "0.0014028"
+      "cost_yuan": "0.0020712"
     },
     {
       "key": {
@@ -245,17 +245,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "21ab487da43ec5e2bddcc0791f4ec42005dc5abe2f19a011602dc97feef2b652",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "b733cdc3c5bfc06c2c596f856ea700b931b7564ba6e0f8794b773f47a030e9c4",
+      "response_text": "覆盖：是\n原句：2024年关闭232家尾部门店，完成31家“胖东来模式”调改；",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-3ceaa563-b89c-93ef-8318-a8e32327a619",
+      "request_id": "chatcmpl-463a8802-1919-9755-a777-f1bfddf5ec93",
       "usage": {
-        "input": 1136,
-        "output": 7,
+        "input": 1381,
+        "output": 34,
         "cached": 0
       },
-      "cost_yuan": "0.0014136"
+      "cost_yuan": "0.001902"
     },
     {
       "key": {
@@ -264,17 +264,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "bd22ed8477b3c5ca5e77b3996b3e304b8adcdfd442dc5920bb8a4ca48be1cfa7",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "26ee2438e4d44e877a1def47af5ccb50bbd3e5fc3fd1ce957d94551a92e73fc2",
+      "response_text": "覆盖：是\n原句：2024年关闭232家尾部门店，完成31家“胖东来模式”调改；",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-bc0dc41e-9a75-9fb6-a130-b4867e755ffb",
+      "request_id": "chatcmpl-d730928c-5bda-9430-814b-4695629e7e50",
       "usage": {
-        "input": 1119,
-        "output": 7,
+        "input": 1364,
+        "output": 34,
         "cached": 0
       },
-      "cost_yuan": "0.0013932"
+      "cost_yuan": "0.0018816"
     },
     {
       "key": {
@@ -283,17 +283,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "80d6a172f29f54890d4cd8ecb4d0dbc065f3cda44719e283bfed5ac714fe1465",
+      "request_digest": "83e9e68a0bc5dd8cec982019702d2464375d302c792d5858e12178497c04c363",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-0ad65ff4-ea83-940f-b713-ff30678203ea",
+      "request_id": "chatcmpl-e596e1c6-ee58-92ed-83f8-63aad05fdcbd",
       "usage": {
-        "input": 1133,
+        "input": 1378,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.00141"
+      "cost_yuan": "0.001704"
     },
     {
       "key": {
@@ -302,17 +302,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "67fa8753c50fb2b6a1c4bcfa87f9596461ecdab661f8b5224aac1e94f32dc1d1",
-      "response_text": "覆盖：否\n原句：",
+      "request_digest": "79f612997d219d585a6f0402ba6eee16c1ccbe05308e1571802a9f174dddbffe",
+      "response_text": "覆盖：是  \n原句：2025年营收进一步下滑至535.08亿元（同比降20.82%），净亏损扩大至25.52亿元，其中第四季度亏损18.43亿元，占全年亏损总额的70%以上 [6]。2025年闭店达381家，且明确2026年起不再推进大范围“胖改”，仅保留小范围二次调优 [5][6]。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-83f67871-546c-94f1-9d15-eb7c777dfca5",
+      "request_id": "chatcmpl-c56444ee-bebb-970f-a9af-6f56cbdf7bc2",
       "usage": {
-        "input": 1132,
-        "output": 7,
+        "input": 1377,
+        "output": 109,
         "cached": 0
       },
-      "cost_yuan": "0.0014088"
+      "cost_yuan": "0.0024372"
     },
     {
       "key": {
@@ -321,17 +321,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "76ffeac3762f51b360934acd3de543dcaf1b1dc379148e5dcc4252ddf890cb98",
+      "request_digest": "2737d3fca09842109321d5c0263fea8eb82dfd6294963cd2b634051aeb938218",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-16baf268-957e-9b1e-b3b5-5573e13b7e2f",
+      "request_id": "chatcmpl-3b0ac21a-bafa-92c4-8b30-3f80dc4fe00e",
       "usage": {
-        "input": 1119,
+        "input": 1364,
         "output": 7,
         "cached": 0
       },
-      "cost_yuan": "0.0013932"
+      "cost_yuan": "0.0016872"
     },
     {
       "key": {
@@ -340,17 +340,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "75c7944eec53923acfa9ebf21bb4e998bf6ef6e698972ee1fbd381e4136bca98",
+      "request_digest": "78e1471b9e05e2dddadd12df2c588de3393be4a935c6292aa3f9a394b3f494dd",
       "response_text": "覆盖：否\n原句：",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-9d7656ae-d80a-9302-895b-11ff15025d9a",
+      "request_id": "chatcmpl-ccd17933-ed95-9fcc-93a1-e56a70a765a0",
       "usage": {
-        "input": 1119,
+        "input": 1364,
         "output": 7,
-        "cached": 896
+        "cached": 0
       },
-      "cost_yuan": "0.0013932"
+      "cost_yuan": "0.0016872"
     },
     {
       "key": {
@@ -359,17 +359,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "e5ab933da6b46c2111f834ccc282772ce4408036d7deca259160a155e5f8845a",
-      "response_text": "支持：是  \n理由：报告未披露营业收入与净利润等核心财务指标",
+      "request_digest": "8546ced48182235f51bed270b7950a49d31841e009eb9f55b790616089396449",
+      "response_text": "支持：是  \n理由：证据未提及2023年营业收入、净利润及门店变动等运营数据",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-020e71b2-88d4-97b0-ba12-744faffb1a64",
+      "request_id": "chatcmpl-13730788-e63f-9fa5-bc8e-df43dd60b914",
       "usage": {
-        "input": 488,
-        "output": 16,
+        "input": 1749,
+        "output": 23,
         "cached": 0
       },
-      "cost_yuan": "0.0007008"
+      "cost_yuan": "0.0022644"
     },
     {
       "key": {
@@ -378,17 +378,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "4fc621e134f54c67019e24817e060e1fb047f7137b457deaaaf062bb44590234",
-      "response_text": "支持：是  \n理由：证据显示核心团队具二十年生鲜供应链经验并具备体系化优势。",
+      "request_digest": "785c9834086424ae7ab1eded3b753eb5e59a0b976ae90d41a174f18f77783a23",
+      "response_text": "支持：是  \n理由：徐雷曾任京东CEO并推动供应链对外赋能，其加入可强化永辉数字化协同能力。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-a5d3325f-828d-96e3-9682-3bd42b26b140",
+      "request_id": "chatcmpl-9cd0a6aa-a424-93f0-bc26-93dcff6cc4b9",
       "usage": {
-        "input": 570,
-        "output": 21,
+        "input": 1309,
+        "output": 27,
         "cached": 0
       },
-      "cost_yuan": "0.0008352"
+      "cost_yuan": "0.0017652"
     },
     {
       "key": {
@@ -397,17 +397,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "38d51a588246505a128711d96ad28df44c9ad0cca5c6d18844b94e53dffb8754",
-      "response_text": "支持：是  \n理由：证据[7]明确提及鲜活肉蛋产品流通环节免征增值税政策。",
+      "request_digest": "178f36cedc0ddb2716eebcca8f9c6a79b601ee5f9a7923e42e5f3543e03fd7b5",
+      "response_text": "支持：是  \n理由：证据明确提及2025年闭店381家及2026年起不再大范围“胖改”。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-cd25fb0e-3ff5-94b6-a6e4-6bd35cc1f6bc",
+      "request_id": "chatcmpl-b46c5fe9-86d7-9533-926b-13648dddc5ad",
       "usage": {
-        "input": 968,
-        "output": 23,
+        "input": 1037,
+        "output": 33,
         "cached": 0
       },
-      "cost_yuan": "0.0013272"
+      "cost_yuan": "0.001482"
     },
     {
       "key": {
@@ -416,17 +416,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "7d0197da558ed70447c2a9010c55cbeb3dc0727dc5019fe7021df0dd3632387e",
-      "response_text": "支持：是  \n理由：证据未提及与竞争对手在业态布局等维度的对比分析",
+      "request_digest": "1405f614918090ec06209fb79527cbc997ec4857e9d94e29e2b51b32459f892a",
+      "response_text": "支持：是  \n理由：证据明确提及2025年三季报流动比率为0.63，低于1.0。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-8afa81e7-4957-92c0-accb-8c1c8c790980",
+      "request_id": "chatcmpl-ac86e19d-5b84-991f-ba2f-2926b58577bc",
       "usage": {
-        "input": 1654,
-        "output": 19,
+        "input": 638,
+        "output": 30,
         "cached": 0
       },
-      "cost_yuan": "0.0021216"
+      "cost_yuan": "0.0009816"
     },
     {
       "key": {
@@ -435,17 +435,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "15569e9d177b621c29ba3a1dcbd694191cdccf0b04c22551ed5e13de603fddbe",
-      "response_text": "支持：是  \n理由：证据未提及2023年数字化投入、核心系统升级、APP数据、到家业务GMV占比及新业态状态。",
+      "request_digest": "3ee6ea6ad5c674891a291d5a6869d35c8bcdc2f3b9bc6211d6d44d4996a690f3",
+      "response_text": "支持：是  \n理由：证据未披露有息负债结构、经营性现金流等核心指标",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-2ff85031-837e-9cf8-bbd4-73c2ef119a77",
+      "request_id": "chatcmpl-f655285a-1d18-954a-8816-c203a5210953",
       "usage": {
-        "input": 1702,
-        "output": 34,
+        "input": 1070,
+        "output": 20,
         "cached": 0
       },
-      "cost_yuan": "0.0022872"
+      "cost_yuan": "0.001428"
     },
     {
       "key": {
@@ -454,17 +454,17 @@
         "call_index": 0
       },
       "endpoint": "chat",
-      "request_digest": "0ed29ffc26e0bd0c7d51f8e0b7c27fbf14c3048d3ea3b2fb3f15baefaf6ff06e",
-      "response_text": "支持：是  \n理由：核心经营数据等关键信息在报告中未披露。",
+      "request_digest": "5c4ad40f7843a26258ac8b166a8deb59bd8e123340ba9121d3b94cdc6da21bcd",
+      "response_text": "支持：是  \n理由：证据显示永辉连续五年亏损，调改未止血，基本面持续恶化。",
       "response_vectors": null,
       "model": "qwen-flash",
-      "request_id": "chatcmpl-c05e785d-35f4-9751-94d2-dc8964504a03",
+      "request_id": "chatcmpl-951990d0-5d59-9d1d-89f6-4cda76426f96",
       "usage": {
-        "input": 1681,
-        "output": 18,
+        "input": 1883,
+        "output": 24,
         "cached": 0
       },
-      "cost_yuan": "0.0021468"
+      "cost_yuan": "0.0024324"
     }
   ]
 }
